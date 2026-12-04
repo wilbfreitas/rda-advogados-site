@@ -143,7 +143,7 @@ body:before{content:"";position:absolute;right:-60px;top:-30px;width:300px;aspec
 <script>
 /* ===== CONFIGURAÇÃO: editar aqui e só aqui ===== */
 var CONFIG={
-  gtmId:'',                                  // ex.: GTM-XXXXXXX
+  gtmId:'GTM-KLTNKZSG',                       // mesmo Tag Manager do site
   site:'https://www.rdaadvogados.com',
   whatsapp:'558530352755',
   utm:'utm_source=instagram&utm_medium=linktree&utm_campaign=bio'
@@ -236,7 +236,7 @@ function route(){
 window.addEventListener('hashchange',route);
 document.addEventListener('click',function(e){
   var b=e.target.closest('[data-back]');if(b){e.preventDefault();location.hash='';if(!location.hash)route();return;}
-  var a=e.target.closest('a[data-id]');if(a)track('linktree_click',{link_id:a.dataset.id,link_url:a.href});
+  var a=e.target.closest('a[data-id]');if(a){track('linktree_click',{link_id:a.dataset.id,link_url:a.href});if(a.href.indexOf('wa.me')>-1)track('whatsapp_click',{cta_id:a.dataset.id,wa_page:'linktree'});}
 });
 route();
 </script>

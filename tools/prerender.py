@@ -22,6 +22,7 @@ with sync_playwright() as p:
         pg.goto(base+path); pg.wait_for_timeout(600)
         pg.evaluate("document.querySelectorAll('img').forEach(i=>i.removeAttribute('loading'))")
         html='<!DOCTYPE html>\n'+pg.evaluate("document.documentElement.outerHTML")
+        html=re.sub(r'<script[^>]*googletagmanager\.com/gtm\.js[^>]*></script>','',html)
         html=html.replace('<head>','<head>\n<base href="/">',1) if '<base ' not in html else html
         out=ROOT+('/index.html' if path=='/' else path+'index.html')
         if path!='/': os.makedirs(os.path.dirname(out),exist_ok=True)
