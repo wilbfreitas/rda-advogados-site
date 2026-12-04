@@ -1,0 +1,237 @@
+=== como-proteger-a-conta-da-empresa-contra-bloqueios
+> **A melhor defesa contra um bloqueio é tratar a conta da empresa como um ativo, com dono, regras e backup.** Poucas medidas simples reduzem muito o risco.
+## Defina a titularidade
+O Business Manager e as páginas devem estar no nome da empresa, com CNPJ e dados atualizados. Evite que a conta fique ligada ao perfil pessoal de um funcionário ou de uma agência.
+## Reforce a segurança
+- Ative a autenticação em duas etapas para todos os administradores.
+- Tenha ao menos dois administradores de confiança.
+- Remova o acesso de quem saiu da empresa ou da agência.
+- Use e-mails corporativos e senhas fortes, guardadas em gerenciador.
+## Cumpra as regras da plataforma
+Leia as políticas de conteúdo e de anúncios do seu segmento, principalmente em áreas sensíveis como saúde, finanças e promessas de resultado. Revise as peças antes de publicar e evite mudanças bruscas de gasto.
+## Tenha um plano B
+Guarde cópias de criativos, listas de clientes e relatórios, e mantenha canais próprios, como site, e-mail e WhatsApp. Assim, um bloqueio não paralisa as vendas.
+? Verificar a empresa na Meta ajuda?
+! Costuma ajudar a comprovar a identidade do negócio e a facilitar eventuais análises. Não é uma garantia contra bloqueios.
+? Preciso de contrato com a agência?
+! Sim. O contrato deve dizer de quem são as contas, os dados e os acessos, e o que acontece ao fim da parceria.
+~ Prevenir custa menos do que recuperar. Vale revisar a estrutura agora.
+@ Quer proteger as contas da sua empresa? Tire suas dúvidas com um especialista da RDA Advogados.
+
+=== conta-de-anuncios-bloqueada-historico-e-publicos-continuam-s
+> **Os dados de clientes são da empresa, mas o histórico e os públicos dentro da conta bloqueada dependem da plataforma.** Por isso, é importante ter cópias antes de qualquer problema.
+## O que é da empresa
+Listas de clientes, dados de CRM, criativos que você produziu, textos, relatórios e resultados de vendas pertencem ao negócio. Esses materiais devem ser guardados fora da plataforma.
+## O que fica na conta
+Públicos personalizados, públicos semelhantes, histórico de campanhas e dados coletados pelo pixel ficam associados à conta de anúncios e ao Business Manager. Se a conta é bloqueada, o acesso a esses elementos pode ser perdido enquanto durar o bloqueio.
+## Como se proteger
+- Exporte relatórios periodicamente e guarde os resultados.
+- Mantenha as listas de clientes em sistema próprio, respeitando a LGPD.
+- Salve os criativos e textos de campanha em pasta da empresa.
+- Se possível, use mais de uma conta de anúncios, em estrutura organizada.
+## Se a conta for recuperada
+Em caso de reativação, os públicos e o histórico podem voltar. Se não forem recuperados, o negócio terá de reconstruir, e as cópias fazem muita diferença.
+? A Meta pode apagar meus públicos?
+! A conta pode perder acesso e, em casos extremos, os dados podem não voltar. Por isso, cópias externas são importantes.
+? Posso pedir os dados de volta?
+! Pode-se pedir o que a plataforma disponibiliza e, em alguns casos, usar a LGPD para solicitar informações sobre os seus dados.
+~ O ativo mais seguro é o que está também sob controle da empresa.
+@ Quer proteger seus dados de anúncios? Tire suas dúvidas com um especialista da RDA Advogados.
+
+=== business-manager-no-nome-da-empresa-por-que-importa
+> **O Business Manager é o painel que reúne páginas, contas de anúncios e acessos. Se ele está no nome de uma pessoa ou da agência, a empresa não tem controle real dos seus ativos.** O ideal é que o dono seja o CNPJ da empresa.
+## Quem deve ser o dono
+A conta de negócios deve ser criada e verificada em nome da empresa, com dados do CNPJ, e administrada por pessoas indicadas por ela. Agências entram como parceiras, com acesso, mas sem ser donas da estrutura.
+## Riscos de um BM no nome de terceiros
+- Se a pessoa ou a agência sai, o acesso pode ser perdido.
+- Em um bloqueio, a empresa tem dificuldade para provar que é titular.
+- Disputas com a agência podem travar as campanhas.
+- Dados e públicos ficam fora do controle da empresa.
+## Como corrigir
+Crie ou assuma o BM da empresa, adicione administradores internos, inclua a agência como parceira e transfira as páginas e contas de anúncios de forma organizada. Em seguida, passe pela verificação da empresa.
+## No contrato com a agência
+Deixe claro: quem é o dono das contas, quem paga, o que acontece ao final e como é feita a entrega dos acessos.
+? Posso mudar o dono do Business Manager?
+! Em geral, não se transfere o BM em si, mas é possível migrar páginas e ativos para um BM novo, seguindo os passos da plataforma.
+? A agência pode ser administradora?
+! Pode ter acesso como parceira. O ideal é que a empresa mantenha administradores próprios.
+~ Quem controla o acesso controla o ativo. Vale conferir hoje de quem é o seu.
+@ Não sabe de quem é o seu Business Manager? Tire suas dúvidas com um especialista da RDA Advogados.
+
+=== conta-banida-da-para-criar-outra
+> **Criar outra conta depois de um banimento pode parecer uma saída rápida, mas costuma ser arriscado.** As regras da plataforma geralmente proíbem criar uma conta nova para contornar uma decisão.
+## Por que é arriscado
+A plataforma pode identificar a nova conta como ligada à anterior e removê-la também. Além de perder o novo trabalho, a empresa pode enfraquecer um eventual recurso sobre a conta original, porque aparece como alguém que não respeitou as regras.
+## O que fazer em vez disso
+- Tentar recuperar a conta original pelos canais oficiais.
+- Documentar o banimento e o prejuízo.
+- Se necessário, avaliar a via formal e a judicial.
+- Em paralelo, fortalecer os canais próprios, como site, e-mail e WhatsApp.
+## E se o negócio não pode parar
+Há casos em que a empresa precisa seguir vendendo durante a disputa. A estratégia deve ser pensada com cuidado: a comunicação com clientes pode ocorrer por outros canais, e qualquer nova presença na plataforma deve respeitar os termos e ser avaliada com apoio jurídico.
+? Posso abrir outra conta em nome de outra pessoa?
+! Não é recomendável. Isso pode ser tratado como tentativa de burlar a decisão e gerar novos bloqueios.
+? E se o banimento for um erro?
+! Nesse caso, a recuperação da conta original é o melhor caminho, com provas e recurso.
+~ Antes de qualquer atalho, vale entender os riscos para o caso da sua empresa.
+@ Teve a conta banida e precisa continuar vendendo? Tire suas dúvidas com um especialista da RDA Advogados.
+
+=== provas-para-contestar-um-bloqueio-de-conta
+> **O recurso e a ação dependem de provas. Quanto mais organizadas, maiores as chances de o seu caso ser entendido.** Vale começar a reunir logo.
+## Provas de titularidade
+- CNPJ, contrato social e documentos dos sócios.
+- Comprovantes de que a conta é da empresa: nota fiscal de anúncios, faturas, e-mails comerciais.
+- Registros de acesso e de administradores.
+## Provas do bloqueio
+- Capturas de tela da notificação, com data e hora.
+- E-mails e mensagens da plataforma.
+- Protocolos de recursos e respostas recebidas.
+Para fatos que podem desaparecer da internet, a ata notarial, lavrada em cartório, é uma forma de provar o conteúdo e a data (artigo 384 do Código de Processo Civil).
+## Provas do prejuízo
+- Histórico de faturamento e de vendas atribuídas à conta.
+- Gastos em anúncios e compromissos com clientes.
+- Contratos que dependem da presença da empresa na plataforma.
+## Como organizar
+Crie uma pasta com os documentos em ordem cronológica. Uma linha do tempo, com datas e fatos, ajuda quem analisa o caso a entender rapidamente o que aconteceu.
+? Prints bastam como prova?
+! Ajudam, mas podem ser contestados. Em casos importantes, vale reforçar com ata notarial e outros documentos.
+? Preciso provar que não violei as regras?
+! É útil mostrar que a empresa cumpre as políticas, com exemplos do conteúdo e do histórico da conta.
+~ Provas bem organizadas são o que faz a diferença entre uma tentativa e um caso consistente.
+@ Quer organizar as provas do seu caso? Tire suas dúvidas com um especialista da RDA Advogados.
+
+=== conta-hackeada-ou-bloqueada-o-que-muda-no-caminho
+> **Conta hackeada e conta bloqueada são problemas diferentes, e cada um pede um caminho próprio.** Confundir os dois atrasa a solução.
+## Conta hackeada
+É quando alguém sem autorização acessa a conta. Os sinais incluem mudança de e-mail e telefone, publicações que você não fez e acessos de lugares desconhecidos. O caminho é o fluxo de segurança da plataforma para contas comprometidas: redefinir a senha, encerrar sessões, remover acessos suspeitos e ativar a autenticação em duas etapas.
+## Conta bloqueada
+É quando a própria plataforma restringe ou desativa a conta, por entender que houve violação de regras ou por questão de segurança. O caminho é o recurso e a verificação de identidade.
+## Quando os dois se misturam
+Às vezes a conta é invadida, o invasor publica algo que viola as regras, e a plataforma bloqueia a conta. Nesse caso, é importante documentar a invasão e explicá-la no recurso, mostrando que o conteúdo não foi feito pela empresa.
+## Medidas adicionais
+- Registrar boletim de ocorrência, quando houver prejuízo.
+- Avisar clientes e parceiros para não seguir links suspeitos.
+- Revisar acessos e dispositivos conectados.
+? Preciso fazer boletim de ocorrência?
+! Pode ajudar a documentar o fato, especialmente se houve golpe ou prejuízo. Não substitui o recurso na plataforma.
+? A empresa responde por golpes feitos por hackers na conta?
+! Depende do caso. Agir rápido e comunicar o ocorrido ajuda a reduzir riscos.
+~ Identificar corretamente o problema é o primeiro passo para recuperar a conta.
+@ Sua conta foi invadida ou bloqueada? Tire suas dúvidas com um especialista da RDA Advogados.
+
+=== instagram-banido-em-dia-de-pico-de-vendas-como-agir
+> **Se a conta é banida em dia de pico de vendas, o primeiro passo é manter o negócio funcionando por outros canais e documentar o prejuízo.** A recuperação pode demorar, mas as vendas não precisam parar.
+## Nas primeiras horas
+- Ative os canais alternativos: site, WhatsApp, e-mail e lista de transmissão.
+- Informe clientes e parceiros sobre como falar com a empresa.
+- Pause campanhas associadas, para evitar gasto sem retorno.
+## Registre o prejuízo
+Anote o horário do bloqueio, o volume de vendas esperado, os pedidos perdidos e os gastos já realizados. Esses registros servem tanto para o recurso quanto para uma eventual ação por danos.
+## Aja em paralelo
+Use o canal oficial de recurso e reúna os documentos de titularidade. Se a conta é essencial e o dano é grande, avalie com um advogado a possibilidade de notificação e de medida de urgência.
+## Prepare-se para a próxima vez
+Dias de pico exigem preparo: revise políticas, evite mudanças bruscas na conta, mantenha backups e tenha um plano de comunicação alternativo. Quem se prepara perde menos quando o problema aparece.
+? Dá para pedir urgência na plataforma?
+! Existem canais de suporte para anunciantes em alguns casos, mas não há garantia de rapidez. Vale tentar e documentar.
+? Posso cobrar o prejuízo da plataforma?
+! Em alguns casos, é possível discutir indenização, desde que haja prova do dano e da falha. Cada situação é analisada individualmente.
+~ Em um pico de vendas, cada hora conta. Um plano de ação ajuda a decidir rápido.
+@ Perdeu a conta em um dia importante? Tire suas dúvidas com um especialista da RDA Advogados.
+
+=== via-administrativa-na-meta-como-funciona
+> **A via administrativa é o caminho de resolver o problema dentro da própria plataforma, antes de recorrer à Justiça.** Ela costuma ser o primeiro passo e tem etapas que valem ser bem conduzidas.
+## Etapas comuns
+- Pedido de revisão da decisão, pelo botão indicado na notificação.
+- Verificação de identidade, com envio de documento ou vídeo.
+- Comprovação de titularidade da empresa, quando é conta de negócio.
+- Canais de suporte a anunciantes, quando disponíveis para a conta.
+## Como aumentar as chances
+Responda com objetividade, anexe documentos legíveis e mantenha os dados iguais aos usados no cadastro. Evite textos longos e emocionais. Explique de forma simples quem é a empresa e por que a conta é legítima.
+## Limites
+Em muitos casos, as respostas são automatizadas ou padronizadas, e há pouca explicação. Quando o caso é complexo, a via administrativa pode não resolver. Nesse ponto, vale avaliar a notificação formal e a via judicial.
+## Registro
+Guarde cada passo: data, canal, protocolo e resposta. Esse histórico é útil caso o caso precise ser levado adiante.
+? É obrigatório esgotar a via administrativa antes de ir à Justiça?
+! Em geral, não é obrigatório. Mas tentar e documentar costuma fortalecer o caso.
+? A resposta é dada por uma pessoa?
+! Nem sempre. Parte das análises é automatizada. Isso é um dos pontos discutidos no debate jurídico atual.
+~ Um recurso bem feito é o primeiro passo de qualquer estratégia.
+@ Quer ajuda para conduzir o recurso? Tire suas dúvidas com um especialista da RDA Advogados.
+
+=== advogado-para-recuperar-conta-quando-vale-a-pena
+> **Vale contratar um advogado quando a conta é importante para o negócio, o recurso não funcionou ou o prejuízo já é relevante.** Em casos simples, pode não ser necessário.
+## Quando costuma valer a pena
+- A conta é o principal canal de vendas ou de atendimento da empresa.
+- O recurso foi negado ou ficou sem resposta.
+- O prazo para pedir revisão está acabando.
+- Há prejuízo financeiro ou reputacional significativo.
+- A empresa quer avaliar uma ação judicial ou indenização.
+## Quando talvez não seja necessário
+Quando o problema é simples, como uma verificação de identidade pendente, ou uma restrição que se resolve ajustando o conteúdo. Nesses casos, seguir o fluxo oficial pode bastar.
+## O que o advogado faz
+Analisa o motivo do bloqueio, organiza as provas, orienta o recurso, elabora notificações e, se for o caso, propõe a ação com pedido de urgência. Também ajuda a estruturar a empresa para reduzir riscos futuros.
+## Cuidado com promessas
+Nenhum profissional sério garante a reativação. O que se pode oferecer é uma análise cuidadosa e a condução do caso com estratégia.
+? Advogado é mais caro do que as empresas que prometem recuperar a conta?
+! Não se deve comparar só pelo preço. Promessas de resultado garantido e pedidos de senha são sinais de alerta.
+? Dá para começar pela via administrativa e contratar depois?
+! Dá, e muitas vezes é o caminho. Mas não deixe os prazos vencerem.
+~ Uma conversa inicial ajuda a decidir se e quando o apoio jurídico faz sentido.
+@ Quer saber se o seu caso precisa de advogado? Tire suas dúvidas com um especialista da RDA Advogados.
+
+=== indenizacao-por-conta-da-meta-bloqueada-indevidamente
+> **Em alguns casos, é possível discutir indenização por um bloqueio indevido, mas ela não é automática.** Depende de provar a falha, o prejuízo e a relação entre os dois.
+## Que tipos de dano são discutidos
+- Danos materiais: o que a empresa efetivamente perdeu, como gastos e prejuízos comprovados.
+- Lucros cessantes: o que a empresa razoavelmente deixou de ganhar (artigo 402 do Código Civil).
+- Dano moral da empresa: a jurisprudência admite que pessoa jurídica possa sofrer dano moral, quando há ofensa à sua honra objetiva, como a reputação (Súmula 227 do STJ).
+## O que é preciso provar
+Que o bloqueio foi indevido, que causou prejuízo e que há prova do valor. Estimativas genéricas costumam ser rejeitadas. A empresa deve apresentar faturamento, histórico de vendas e documentos que mostrem o impacto.
+## Limites
+Os entendimentos variam, e os valores concedidos dependem do caso. Muitos processos priorizam a reativação da conta e deixam a indenização para uma fase posterior.
+## Estratégia
+A indenização pode ser pedida junto com a reativação, ou em ação separada. A escolha depende de prova, tempo e objetivo da empresa.
+? Todo bloqueio dá direito a indenização?
+! Não. É preciso mostrar que o bloqueio foi indevido e que houve dano.
+? Quanto posso receber?
+! Não há valor padrão. Depende da prova do prejuízo e da análise do juiz.
+~ Uma análise realista de provas e riscos orienta a decisão de pedir ou não indenização.
+@ Teve prejuízo com um bloqueio? Tire suas dúvidas com um especialista da RDA Advogados.
+
+=== acao-do-mpf-contra-a-meta-o-que-muda-para-empresas
+> **O Ministério Público Federal ajuizou, em outubro de 2026, uma ação civil pública para tentar barrar bloqueios arbitrários da Meta.** O tema interessa às empresas, mas a ação não substitui o caso individual.
+## O que foi noticiado
+Segundo o próprio MPF, em 21 de outubro de 2026 foi ajuizada, na Justiça Federal do Rio Grande do Sul, a ação civil pública nº 5072264-10.2026.4.04.7100, com pedido de urgência, contra a Meta e a Facebook Serviços Online do Brasil. A ação busca barrar bloqueios, suspensões e restrições de alcance considerados arbitrários no Instagram, Facebook e WhatsApp. Segundo a imprensa, entre os pedidos está que as contestações sejam analisadas por equipes humanas, e não apenas por sistemas automatizados.
+## O que isso significa para empresas
+O debate coletivo reforça a pressão por transparência e por revisão humana. Mas o resultado ainda depende do andamento do processo, e uma decisão coletiva não resolve, por si só, a situação específica de cada conta bloqueada.
+## O que a empresa deve continuar fazendo
+- Documentar o bloqueio e o prejuízo.
+- Seguir os canais de recurso da plataforma.
+- Avaliar, no caso individual, a notificação e a via judicial.
+Convém acompanhar o andamento da ação, porque decisões e prazos podem mudar.
+? Posso aderir à ação do MPF?
+! Em regra, não se adere a uma ação civil pública como em uma ação própria. Eventuais efeitos dependem do que for decidido e de como a decisão for aplicada.
+? Isso muda o meu caso?
+! Pode influenciar o debate, mas cada caso exige análise própria, com suas provas.
+~ Acompanhe o tema, e cuide do seu caso com documentação e estratégia.
+@ Quer entender como o debate afeta a sua empresa? Tire suas dúvidas com um especialista da RDA Advogados.
+
+=== pagamento-de-anuncios-recusado-e-bloqueio
+> **Pagamento recusado nem sempre é bloqueio, mas pode levar a um.** Entender a diferença evita decisões erradas.
+## Quando é só problema de pagamento
+Cartão vencido, limite insuficiente, recusa do banco ou dados desatualizados fazem a cobrança falhar e os anúncios pararem de rodar. A conta continua existindo, e a solução costuma ser atualizar a forma de pagamento e quitar o saldo em aberto.
+## Quando vira restrição
+Cobranças repetidamente recusadas, dívida acumulada ou atividade de pagamento considerada suspeita podem levar a restrição da conta de anúncios. Nesse caso, a plataforma pode exigir verificação, pagamento do valor em aberto ou análise adicional.
+## Como agir
+- Veja a mensagem na central de cobrança da conta.
+- Atualize o cartão ou use outra forma de pagamento em nome da empresa.
+- Quite valores pendentes.
+- Mantenha o limite de gasto compatível com o orçamento.
+## Prevenção
+Tenha uma forma de pagamento reserva, acompanhe o saldo e evite mudar muito os padrões de gasto. Também mantenha os dados da empresa iguais aos do cartão e do cadastro.
+? Posso perder a conta por inadimplência?
+! A conta pode ser restringida até a regularização. O risco aumenta se há dívidas altas e recorrentes.
+? E se o banco recusa por segurança?
+! Fale com o banco para liberar a cobrança, e tente novamente. Se persistir, use outra forma de pagamento.
+~ A maior parte dos problemas de pagamento é simples de resolver se tratada logo.
+@ Seu pagamento de anúncios foi recusado? Tire suas dúvidas com um especialista da RDA Advogados.

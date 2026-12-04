@@ -1,0 +1,168 @@
+=== conta-da-meta-bloqueada-o-que-fazer-nas-primeiras-48-horas
+> **Nas primeiras 48 horas depois de um bloqueio, o mais importante é registrar o que aconteceu, seguir os canais oficiais e não tomar medidas precipitadas.** O que você faz agora influencia o que será possível provar depois.
+## O que fazer logo
+- Registre tudo: capturas de tela da mensagem de bloqueio, data, hora e o que a plataforma apontou como motivo.
+- Veja o prazo para pedir revisão: ele costuma aparecer na própria notificação. Não deixe vencer.
+- Use o canal oficial de recurso ou de verificação de identidade. Siga as instruções da tela.
+- Guarde os e-mails recebidos da Meta, inclusive os que parecem automáticos.
+## O que evitar
+Não crie várias contas para contornar o bloqueio: isso pode violar os termos da plataforma e piorar a situação. Também não repita o mesmo recurso dezenas de vezes, nem forneça dados a quem promete recuperar a conta por fora do canal oficial. Golpes desse tipo são comuns.
+## O que organizar
+Reúna o que mostra que a conta é da empresa: CNPJ, contrato social, notas fiscais de anúncios, histórico de faturamento e quem eram os administradores. Esses documentos servem tanto para o recurso quanto para uma eventual ação.
+? Dá para recuperar a conta em 48 horas?
+! Não há prazo fixo. Algumas contas voltam rápido, outras não. As 48 horas servem para organizar o caminho, não para garantir o resultado.
+? Devo contratar alguém que promete recuperar a conta?
+! Com cautela. Desconfie de promessas de resultado garantido e de quem pede senha ou acesso por fora dos canais oficiais.
+~ O caminho certo depende do tipo de bloqueio e da importância da conta para o negócio.
+@ Sua empresa teve a conta da Meta bloqueada? Tire suas dúvidas com um especialista da RDA Advogados.
+
+=== conta-restrita-limitada-ou-desativada-entenda-a-diferenca
+> **Restrita, limitada e desativada são situações diferentes, com consequências e caminhos diferentes.** Saber qual é a sua é o primeiro passo.
+## Conta restrita ou limitada
+Em geral, a plataforma mantém a conta no ar, mas retira alguma função: o alcance cai, os anúncios são pausados, não é possível publicar ou impulsionar. É uma medida menos grave, e muitas vezes tem um prazo ou uma ação indicada para ser resolvida.
+## Conta desativada, suspensa ou banida
+Aqui a conta deixa de ser acessível. É a situação mais grave, porque a empresa perde acesso a conteúdo, seguidores, mensagens e, no caso de anúncios, a histórico e públicos. Normalmente há uma opção de pedir revisão dentro de um prazo.
+## Como identificar a sua
+- Leia a mensagem completa que a plataforma exibiu.
+- Veja no Status da conta, nas configurações da Meta, se há aviso e qual é o motivo apontado.
+- Verifique se o problema é da conta pessoal, da página, do Business Manager ou da conta de anúncios.
+## Por que a diferença importa
+Cada tipo exige uma resposta: uma restrição pode ser resolvida corrigindo o conteúdo ou verificando a identidade. Uma desativação costuma exigir recurso formal e, às vezes, apoio jurídico.
+? Conta limitada pode virar desativada?
+! Pode, se a violação continuar ou for considerada grave. Por isso, vale resolver a restrição o quanto antes.
+? O motivo indicado sempre é o real?
+! A plataforma informa o motivo de forma geral. Pode ser necessário investigar o que realmente disparou a medida.
+~ Classificar bem o problema é metade da solução.
+@ Não sabe qual é a situação da sua conta? Tire suas dúvidas com um especialista da RDA Advogados.
+
+=== conta-de-anuncios-bloqueada-os-motivos-mais-comuns
+> **Contas de anúncios costumam ser bloqueadas por poucos motivos, e a maioria deles pode ser evitada.** Conhecê-los ajuda a prevenir e a montar o recurso.
+## Os motivos mais frequentes
+- Violação das políticas de publicidade: promessas exageradas, conteúdo proibido ou sensível, antes e depois enganoso.
+- Problemas de pagamento: cartão recusado, cobrança em aberto, atividade de pagamento considerada suspeita.
+- Atividade incomum: mudanças bruscas de gasto, de país ou de dispositivo de acesso.
+- Identidade e empresa não verificadas, ou dados inconsistentes entre o perfil e os documentos.
+- Páginas ou domínios associados a reclamações, ou a anúncios anteriores reprovados.
+## O que a empresa pode controlar
+Manter a empresa verificada no Business Manager, usar forma de pagamento em nome da empresa, revisar anúncios antes de subir e evitar acessos de muitos dispositivos desconhecidos. Também é importante saber quem tem acesso à conta, e remover quem saiu da empresa.
+## Quando o motivo não está claro
+Às vezes a notificação não explica o que gerou a medida. Nesses casos, vale reunir o histórico dos anúncios recentes e dos pagamentos e usar essa linha do tempo no recurso.
+? Um anúncio reprovado bloqueia a conta?
+! Um anúncio reprovado, isolado, em geral não. Reprovações repetidas e graves aumentam o risco.
+? Trocar o cartão resolve?
+! Se o problema for de pagamento, pode ajudar. Se for de política ou de identidade, não resolve sozinho.
+~ Entender o motivo certo é o que define o recurso certo.
+@ Sua conta de anúncios foi bloqueada? Tire suas dúvidas com um especialista da RDA Advogados.
+
+=== instagram-banido-caminhos-para-tentar-recuperar-a-conta
+> **Quando o Instagram é banido, há caminhos para tentar recuperar a conta, mas nenhum deles tem resultado garantido.** A estratégia depende do motivo, do tempo e da importância da conta para o negócio.
+## Caminho 1: recurso pelos canais oficiais
+Siga a opção de pedir revisão na própria notificação ou no aplicativo. Responda com clareza, sem agressividade, e envie o que for solicitado, como documento de identidade ou comprovante de que a empresa é a titular.
+## Caminho 2: verificação e documentação
+Se a conta é de uma empresa, reúna CNPJ, contrato social, nota fiscal de serviços, links do site e de outras redes que mostram a identidade do negócio. A coerência dessas informações ajuda a plataforma a identificar quem é o titular.
+## Caminho 3: notificação formal
+Quando o recurso não funciona, uma notificação extrajudicial à plataforma pode formalizar o pedido e registrar as tentativas.
+## Caminho 4: ação judicial
+Em casos em que a conta é essencial e o dano é real, é possível pedir à Justiça a reativação, inclusive por medida de urgência. Esse é um caminho a ser analisado caso a caso.
+? Posso criar outra conta enquanto isso?
+! Evite. Criar contas para contornar o banimento pode violar os termos da plataforma e prejudicar o recurso.
+? Quanto tempo leva?
+! Não há prazo fixo. O que se pode fazer é organizar o caso para que o caminho escolhido seja o mais eficiente.
+~ Cada caso é individual. A análise do motivo e das provas orienta a escolha do caminho.
+@ Seu Instagram foi banido? Tire suas dúvidas com um especialista da RDA Advogados.
+
+=== bloqueio-na-meta-a-plataforma-precisa-explicar-o-motivo
+> **A plataforma deve dar informações sobre o bloqueio, mas o nível de explicação ainda é um ponto discutido.** O dever de transparência ganhou força no debate jurídico recente.
+## O que as regras trazem
+O Marco Civil da Internet e a legislação de defesa do consumidor, quando aplicáveis, orientam a ideia de que o usuário precisa saber por que foi atingido por uma medida. Além disso, a decisão recente do Supremo Tribunal Federal sobre o Marco Civil reforçou deveres de autorregulação e de devido processo das plataformas.
+## Na prática
+Muitas notificações trazem motivos genéricos, como "violação das políticas da comunidade". Isso gera dificuldade para o usuário se defender. Quando a explicação é insuficiente, a empresa pode pedir esclarecimentos pelos canais oficiais e, se necessário, formalizar o pedido por notificação.
+## O que pedir
+- Qual política foi violada e qual conteúdo ou ação motivou a medida.
+- Se a decisão foi automatizada ou revisada por pessoa.
+- Qual é o procedimento de recurso e o prazo.
+## O que isso significa para a empresa
+O dever de explicar não garante a reativação automática, mas ajuda a construir o recurso e fortalece uma eventual discussão judicial sobre falta de fundamentação.
+? A Meta pode bloquear sem avisar?
+! Em regra, deve haver comunicação. A forma e o grau de detalhe variam, e são discutidos.
+? Falta de explicação é motivo para ir à Justiça?
+! Pode ser um dos argumentos, junto com outros fatores, como o dano e a importância da conta.
+~ Um recurso bem fundamentado em transparência e provas tende a ser mais forte.
+@ Recebeu um bloqueio sem explicação clara? Tire suas dúvidas com um especialista da RDA Advogados.
+
+=== processar-a-meta-por-bloqueio-de-conta-quando-cabe
+> **Processar a Meta pode ser cabível quando o bloqueio causa prejuízo real e os caminhos administrativos não funcionaram.** Mas não é a primeira medida, nem é adequada para todo caso.
+## Quando pode fazer sentido
+- A conta é essencial para o negócio, com dano comprovável.
+- O recurso administrativo foi negado ou ignorado.
+- Há indícios de erro, de ausência de fundamentação ou de violação do devido processo.
+- A empresa tem provas de que cumpre as regras e de que é a titular.
+## O que se pode pedir
+O pedido pode envolver a reativação da conta, a manutenção do acesso e, quando houver prova do dano, a indenização por prejuízos materiais e morais. Em casos urgentes, é possível pedir uma medida liminar.
+## O que considerar antes
+A escolha do foro, de quem acionar e das provas depende do contrato aceito, do tipo de conta e da situação. Também é preciso pesar custos, prazos e riscos: o resultado não é garantido, e o processo pode levar tempo.
+## A importância das provas
+Quanto mais organizada a documentação, mais forte o caso: notificações, e-mails, histórico de anúncios, faturamento associado e a linha do tempo do bloqueio.
+? Qualquer bloqueio justifica um processo?
+! Não. Bloqueios que podem ser resolvidos administrativamente, ou sem dano relevante, costumam não justificar ação.
+? Posso acionar a Meta no Brasil?
+! Em geral, é possível, mas a escolha do réu e do foro depende do caso e do contrato.
+~ A decisão de processar deve vir depois de uma análise cuidadosa de custos, provas e alternativas.
+@ Pensa em acionar a Justiça por causa do bloqueio? Tire suas dúvidas com um especialista da RDA Advogados.
+
+=== acao-judicial-para-reativar-instagram-como-funciona-a-limina
+> **A liminar é uma decisão provisória, dada no começo do processo, que pode determinar a reativação da conta enquanto a ação continua.** Ela não decide o caso final, mas muda a situação da empresa no meio do caminho.
+## O que o juiz analisa
+Para conceder a tutela de urgência, o Código de Processo Civil (artigo 300) exige dois elementos: a probabilidade do direito e o perigo de dano ou risco ao resultado útil do processo. Na prática, a empresa precisa mostrar que provavelmente tem razão e que esperar até o fim do processo causaria prejuízo grave.
+## O que ajuda a conseguir
+- Provas de que a conta é da empresa e é usada para vendas.
+- Evidência do prejuízo diário, como pedidos perdidos.
+- Linha do tempo do bloqueio e dos recursos feitos.
+- Pedido objetivo: reativar a conta, e não discutir tudo de uma vez.
+## O que pode acontecer depois
+Se o juiz concede a liminar, pode fixar prazo e multa diária pelo descumprimento. Se nega, a empresa pode recorrer. Em qualquer caso, a ação segue, e a decisão final pode confirmar ou revogar a liminar.
+? A liminar garante a reativação?
+! Não. Ela depende da decisão do juiz, e também do cumprimento pela plataforma.
+? Quanto tempo leva para sair?
+! Pode ser rápido, em dias, mas não há prazo certo. Depende do caso e do juízo.
+~ Quem pede a liminar com provas organizadas tem mais chance de ser ouvido rápido.
+@ Quer entender se cabe uma liminar no seu caso? Tire suas dúvidas com um especialista da RDA Advogados.
+
+=== recuperacao-de-conta-da-meta-bloqueada-de-quanto-tempo-estam
+> **Não existe prazo fixo para recuperar uma conta da Meta bloqueada.** Há contas que voltam em dias e outras que levam meses, ou nunca voltam. O que dá para fazer é reduzir a incerteza.
+## O que faz o tempo variar
+- O motivo do bloqueio, que pode ser simples, como verificação de identidade, ou grave.
+- O caminho escolhido: recurso, notificação ou ação judicial.
+- A qualidade da documentação apresentada.
+- Se a plataforma responde pelo canal de recurso ou não.
+## Como se preparar
+Organize cedo os documentos que provam a titularidade e o uso da conta. Registre as datas de cada tentativa, para saber quanto tempo se passou sem resposta. Isso ajuda a decidir quando mudar de estratégia.
+## Quando mudar de caminho
+Se o recurso administrativo não tem resposta em um tempo razoável, vale considerar a notificação formal. Se o dano continua e a conta é essencial, a via judicial passa a ser uma opção.
+## Cuidado com promessas
+Quem promete prazo ou resultado garantido está dizendo algo que ninguém controla. A decisão final é da plataforma ou do juiz.
+? Qual é o prazo médio?
+! Não há um número confiável para todos os casos. Cada situação tem a sua linha do tempo.
+? O prazo muda se eu contratar advogado?
+! A atuação organizada pode ajudar o caso a andar com mais clareza, mas não garante prazo.
+~ O mais útil é ter um plano e um calendário de decisão, e não esperar indefinidamente.
+@ Está esperando a recuperação da conta? Tire suas dúvidas com um especialista da RDA Advogados.
+
+=== recurso-sem-resposta-na-meta-o-que-fazer
+> **Quando o recurso fica sem resposta, a empresa deve documentar o silêncio e escalar o caminho, em vez de repetir o mesmo pedido.** Persistir apenas no mesmo canal costuma dar pouco resultado.
+## Primeiro, confira se o recurso foi recebido
+Veja se há um número de protocolo, uma confirmação por e-mail ou um status no aplicativo. Se não houver, repita o pedido uma vez, com os mesmos documentos, e anote a data.
+## Documente o silêncio
+- Guarde capturas de tela da solicitação e da ausência de resposta.
+- Registre o dia de cada tentativa.
+- Mantenha cópias dos documentos enviados.
+## Escale com método
+Depois de um tempo razoável, pode-se enviar uma notificação formal ao representante da empresa no Brasil, solicitando a análise, e informando que o caso pode ser levado à Justiça. Em muitos casos, a notificação gera movimentação. Se não gerar, a ação judicial pode ser avaliada.
+## O que não fazer
+Evite enviar centenas de solicitações ou criar novas contas, porque isso pode ser tratado como abuso e prejudicar o caso.
+? Quantas vezes posso recorrer?
+! O número varia conforme o canal. Mais importante do que repetir é melhorar a qualidade do pedido e das provas.
+? A notificação extrajudicial é obrigatória antes da ação?
+! Não, mas pode ser útil para registrar a tentativa de solução e o prazo dado à plataforma.
+~ Silêncio da plataforma também é um fato relevante. Registre-o com cuidado.
+@ Seu recurso não foi respondido? Tire suas dúvidas com um especialista da RDA Advogados.

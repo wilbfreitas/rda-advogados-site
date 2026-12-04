@@ -1,0 +1,183 @@
+=== conflito-entre-socios-como-resolver-sem-ir-a-justica
+> **A maior parte dos conflitos entre sócios pode ser resolvida sem processo, e quase sempre isso é melhor para a empresa.** O caminho mais rápido costuma ser o que foi previsto antes do conflito.
+## Comece pelo contrato e pelo acordo
+Antes de qualquer medida, leia o que os sócios assinaram. Muitos acordos já preveem etapas: primeiro uma conversa formal, depois mediação, e só então arbitragem ou Justiça. Seguir o caminho combinado evita nulidades.
+## Os caminhos fora da Justiça
+- Negociação direta, com ata e prazo, para registrar o que foi decidido.
+- Mediação, com um terceiro neutro que ajuda os sócios a chegar a um acordo (Lei 13.140/2015).
+- Arbitragem, quando prevista, em que um árbitro decide e a decisão tem força de sentença (Lei 9.307/1996).
+- Saída negociada: um sócio compra a parte do outro, com preço e prazo definidos.
+## Quando a Justiça é inevitável
+Se há risco de dano imediato à empresa, ou se um dos lados descumpre o que foi combinado, pode ser necessário recorrer ao Judiciário, inclusive por medidas de urgência. Ainda assim, vale tentar documentar as tentativas de acordo.
+? Mediação é obrigatória?
+! Só se estiver prevista no contrato ou no acordo. Mesmo sem obrigação, costuma ser vantajosa.
+? Arbitragem é mais rápida que a Justiça?
+! Em geral, sim, mas depende do caso. Ela exige previsão em cláusula e tem custos próprios.
+~ Resolver cedo e com método preserva o valor da empresa e a relação entre os sócios.
+@ Está em conflito com um sócio? Tire suas dúvidas com um especialista da RDA Advogados.
+
+=== dissolucao-parcial-de-sociedade-o-que-e
+> **Dissolução parcial é o processo em que um sócio sai da sociedade e a empresa continua funcionando.** É o caminho para resolver a saída quando as partes não chegam a um acordo.
+## Em que casos acontece
+O Código de Processo Civil (artigos 599 a 609) prevê a ação de dissolução parcial em situações como morte de um sócio, retirada de quem quer sair, exclusão de sócio e saída de quem discorda de uma mudança no contrato. Também pode ser usada em sociedades anônimas fechadas, quando acionistas que representam ao menos 5% do capital demonstram que a empresa não consegue cumprir o seu fim.
+## O que o juiz decide
+A ação tem duas fases principais. Na primeira, o juiz decide se o sócio pode sair e qual é a data da saída. Na segunda, ocorre a apuração de haveres, que é o cálculo do valor devido ao sócio que sai.
+- A data de saída define o balanço usado no cálculo.
+- A apuração costuma envolver perito contábil.
+- A empresa pode pagar o valor conforme o contrato ou conforme a lei.
+## Alternativa
+Muitas vezes o acordo é mais rápido e barato. Quando as partes concordam sobre quem sai, quando e por quanto, a saída pode ser feita por alteração contratual, sem processo.
+? A empresa fecha com a dissolução parcial?
+! Não. A empresa continua. Só o sócio que sai deixa a sociedade.
+? Quanto tempo leva uma ação de dissolução parcial?
+! Depende do caso e da complexidade do cálculo. A apuração de haveres costuma ser a fase mais demorada.
+~ Quando a saída é inevitável, a organização das provas e do critério de cálculo faz diferença.
+@ Precisa resolver a saída de um sócio? Tire suas dúvidas com um especialista da RDA Advogados.
+
+=== distribuicao-de-lucros-entre-socios-regras-e-cuidados
+> **Distribuir lucros exige que a empresa tenha lucro apurado, regras claras e, a partir de 2026, atenção ao novo imposto sobre dividendos.** Retirar dinheiro sem esses cuidados pode gerar problemas com sócios e com o fisco.
+## Regras básicas
+Os lucros são divididos conforme a participação de cada sócio no capital, salvo regra diferente do contrato (artigo 1.007 do Código Civil). A distribuição só deve sair de lucros apurados em balanço regular. Distribuir quando não há lucro pode obrigar os sócios a devolver os valores e responsabilizar os administradores (artigo 1.009).
+## O que mudou com a Lei 15.270/2025
+Desde janeiro de 2026, a lei prevê retenção de Imposto de Renda na fonte de 10% quando uma mesma empresa paga lucros e dividendos acima de R$ 50 mil por mês a uma mesma pessoa física residente no Brasil. Há regra de transição para lucros apurados até 2025 com distribuição aprovada dentro do prazo, e a aplicação a empresas do Simples Nacional é discutida. Cada caso deve ser conferido com o contador.
+## Cuidados práticos
+- Registrar a deliberação de distribuição em ata ou alteração.
+- Manter a contabilidade em dia, com balanço.
+- Conferir se o contrato prevê distribuição desproporcional e se isso é válido.
+- Planejar o valor e o calendário das retiradas.
+? Pró-labore e lucros são a mesma coisa?
+! Não. Pró-labore é a remuneração pelo trabalho do sócio. Lucros são o resultado da empresa distribuído aos sócios.
+? Posso retirar mais do que a minha participação?
+! Só se o contrato permitir e se a regra for válida. Retirar sem base pode ser questionado pelos demais sócios.
+~ O planejamento tributário e societário deve andar junto. Um erro de forma pode custar caro.
+@ Quer organizar a distribuição de lucros? Tire suas dúvidas com um especialista da RDA Advogados.
+
+=== venda-da-parte-do-socio-a-terceiros-precisa-avisar-os-demais
+> **Na maioria dos casos, sim.** O contrato ou o acordo costuma exigir aviso e, às vezes, dar aos outros sócios o direito de comprar primeiro. E a lei também limita a venda em sociedades limitadas.
+## O que diz a lei na sociedade limitada
+O Código Civil (artigo 1.057) permite que o sócio ceda suas quotas a outro sócio, sem consentimento dos demais, e a um estranho, se os titulares de mais de um quarto do capital não se opuserem. O contrato social pode estabelecer regra diferente, mais ou menos restritiva. A cessão só vale perante a sociedade e terceiros depois da alteração contratual.
+## O direito de preferência
+Muitos contratos e acordos preveem que, antes de vender para fora, o sócio deve oferecer a parte aos demais, pelo mesmo preço e nas mesmas condições. Se os outros não compram, a venda a terceiro pode seguir.
+- Notificar os demais sócios por escrito.
+- Respeitar o prazo de resposta previsto no contrato.
+- Manter as condições oferecidas ao terceiro.
+## Se a venda ocorrer sem seguir as regras
+Pode ser contestada e anulada, e o sócio pode ser responsabilizado. O comprador também corre o risco de pagar por uma participação que não consegue registrar.
+? Posso vender minha parte para quem eu quiser?
+! Depende do contrato e da lei. Em sociedades limitadas, há limites, e a venda a estranhos pode ser impedida.
+? Preciso do consentimento de todos?
+! Não necessariamente. O contrato define. Na falta de regra, a lei exige que não haja oposição relevante.
+~ Antes de negociar com um comprador, vale conferir o que o contrato exige.
+@ Quer vender ou comprar participação em uma empresa? Tire suas dúvidas com um especialista da RDA Advogados.
+
+=== divida-pessoal-de-socio-como-proteger-a-empresa
+> **A dívida pessoal de um sócio não é dívida da empresa, mas o credor pode alcançar a participação dele.** Por isso, a empresa precisa de regras para esse cenário.
+## O que a lei diz
+O Código Civil (artigo 1.026) permite que o credor de um sócio busque o que ele tem a receber da empresa, como lucros, e, se isso não bastar, a liquidação da sua quota. O Código de Processo Civil (artigo 861) detalha o procedimento: a empresa é avisada da penhora de quotas e tem prazo para apresentar balanço e para oferecer a quota aos demais sócios, com preferência, ou para liquidá-la.
+## Como proteger a empresa
+- Prever no contrato ou no acordo o direito de preferência dos sócios sobre quotas penhoradas.
+- Definir como a quota será avaliada e paga.
+- Manter a contabilidade e os balanços atualizados, para sustentar o valor correto.
+- Separar as finanças da empresa e as do sócio.
+## Cuidados
+Não se deve esvaziar a empresa ou transferir bens de forma apressada: isso pode ser visto como fraude. Um credor que vê patrimônio sendo escondido pode pedir a desconsideração da personalidade jurídica.
+? O credor do sócio pode penhorar o caixa da empresa?
+! Em regra, não. A empresa tem patrimônio próprio. O credor busca a participação do sócio e os valores que ele tem a receber.
+? A empresa pode impedir a entrada de um novo sócio por causa de uma penhora?
+! Pode oferecer a quota aos demais, e o contrato pode prever regras para isso. Sem regra, o procedimento do Código de Processo Civil se aplica.
+~ Quanto antes a empresa se preparar, menor o impacto de uma dívida alheia sobre ela.
+@ Um sócio tem dívidas e você teme pela empresa? Tire suas dúvidas com um especialista da RDA Advogados.
+
+=== clausula-leonina-o-que-e-e-por-que-e-proibida
+> **Cláusula leonina é a que exclui um sócio de participar dos lucros ou de suportar as perdas da empresa.** O Código Civil considera essa cláusula nula.
+## O que a lei proíbe
+O artigo 1.008 do Código Civil declara nula a estipulação contratual que exclua qualquer sócio de participar dos lucros e das perdas. A ideia é simples: quem é sócio divide o risco e o resultado. O sócio que só ganha, ou que nunca perde, está em posição de vantagem indevida.
+## Exemplos de cláusulas que podem ser leoninas
+- Um sócio recebe sempre lucro, mesmo se a empresa tem prejuízo.
+- Um sócio nunca responde por perdas, qualquer que seja o resultado.
+- Um sócio é totalmente afastado dos lucros sem contrapartida válida.
+## O que é permitido
+Isso não impede que os sócios combinem proporções diferentes de lucros e perdas, desde que ninguém fique totalmente fora. Também é possível ter sócios com direitos distintos, como preferência na distribuição ou voto diferente, dentro dos limites do contrato e da lei.
+? Uma cláusula leonina invalida o contrato inteiro?
+! Em regra, a cláusula é nula, e o restante do contrato pode ser mantido. Depende do caso.
+? Posso dar a um sócio uma parcela maior dos lucros?
+! Pode, se o contrato assim dispuser e se isso não exclua nenhum sócio de lucros ou de perdas.
+~ Uma cláusula nula não protege ninguém. Vale revisar o contrato antes que ela seja testada.
+@ Quer revisar seu contrato social ou acordo? Tire suas dúvidas com um especialista da RDA Advogados.
+
+=== acordo-de-socios-em-empresa-familiar
+> **Em empresa familiar, o acordo de sócios precisa tratar de duas coisas ao mesmo tempo: o negócio e a família.** Quando a mistura não é organizada, o conflito de família vira conflito da empresa.
+## O que costuma entrar
+- Quem pode ser sócio: filhos, cônjuges, genros e noras.
+- Quem pode trabalhar na empresa e em quais condições.
+- Como o valor da empresa e o pró-labore são definidos.
+- O que acontece em caso de morte, divórcio ou incapacidade de um sócio.
+## Sucessão e herdeiros
+O acordo deve prever o que acontece com as quotas quando um sócio morre: se os herdeiros entram como sócios, se a empresa compra a parte, ou se é combinado um pagamento ao longo do tempo. Esse tema se liga ao planejamento sucessório da família.
+## Governança
+Muitas famílias criam um conselho de família e regras de decisão, separando a discussão de família da gestão da empresa. Essas regras podem constar do acordo de sócios ou de um protocolo familiar.
+? O protocolo familiar é a mesma coisa que o acordo de sócios?
+! Não. O protocolo familiar trata de valores e regras da família em relação ao negócio. O acordo de sócios tem força contratual e trata de direitos e deveres.
+? Todos os familiares precisam assinar?
+! Os que serão sócios precisam. Os demais podem aderir a regras de convivência de forma complementar.
+~ Quanto mais cedo o acordo é feito, mais fácil a conversa. Depois de um conflito, tudo fica mais difícil.
+@ Tem empresa familiar e quer organizar a sucessão? Tire suas dúvidas com um especialista da RDA Advogados.
+
+=== divorcio-de-socio-o-que-acontece-com-a-parte-dele
+> **O divórcio do sócio não faz o cônjuge virar sócio da empresa.** Mas pode afetar o valor que a participação representa e o que o ex-cônjuge pode receber.
+## O que diz a lei
+O Código Civil (artigo 1.027) estabelece que os herdeiros do cônjuge de um sócio, ou o cônjuge do que se separou judicialmente, não podem exigir desde logo a parte que lhe couber na quota social. Eles têm direito a concorrer à divisão periódica dos lucros, até a liquidação da sociedade.
+## Na prática
+A participação do sócio entra na partilha de bens conforme o regime do casamento. Mas a empresa não precisa aceitar o ex-cônjuge como sócio. Na prática, a discussão costuma ser sobre o valor da participação.
+- Regime de bens: comunhão parcial, comunhão universal ou separação.
+- Se a empresa foi criada antes ou depois do casamento.
+- Como o valor da participação é calculado.
+## Como proteger a empresa
+Pacto antenupcial, contrato social e acordo de sócios podem prever regras: por exemplo, que as quotas só podem ser transferidas a terceiros com consentimento e que, na partilha, o cônjuge receba o valor em dinheiro.
+? O ex-cônjuge pode entrar na empresa?
+! Em regra, não. A sociedade não é obrigada a aceitá-lo. Ele tem direito ao valor da participação.
+? O que ajuda a proteger a empresa?
+! Cláusulas no contrato e no acordo, e o planejamento do regime de bens antes do casamento.
+~ Divórcio e sociedade se cruzam em muitos pontos. Vale tratar o tema antes do problema.
+@ Quer proteger a empresa em caso de divórcio de sócio? Tire suas dúvidas com um especialista da RDA Advogados.
+
+=== clausulas-que-nao-podem-faltar-no-acordo-de-socios
+> **Um bom acordo de sócios não precisa ser longo, mas precisa cobrir alguns pontos que costumam gerar conflito.** Estas são as cláusulas que mais fazem diferença.
+## As cláusulas essenciais
+- Decisões: quais temas exigem aprovação de todos, de quem tem maioria ou de quórum especial.
+- Administração: quem administra, com quais poderes e limites.
+- Entrada e saída: regras de venda de participação, preferência, tag along e drag along.
+- Avaliação: como a participação é avaliada quando um sócio sai, morre ou é excluído.
+- Impasse: mediação, arbitragem ou outro método para resolver empates.
+- Não concorrência e confidencialidade.
+- Distribuição de lucros e retiradas.
+## Cláusulas que dependem da empresa
+Em startups, vesting e cláusulas de investidor. Em empresas familiares, sucessão e regras para herdeiros. Em empresas com um sócio que trabalha e outro que investe, regras de dedicação e remuneração.
+## Cuidados na redação
+Cada cláusula deve ser clara, sem termos vagos. Também é preciso que o acordo converse com o contrato social e com a lei. Cláusulas nulas, como a leonina, não valem e podem enfraquecer o documento.
+? O acordo precisa prever todos os cenários?
+! Não. Precisa cobrir os mais prováveis e ter um método para resolver os imprevistos.
+? Quanto custa não ter essas cláusulas?
+! Costuma custar mais do que escrevê-las, porque o conflito sem regras é mais longo e mais caro.
+~ Um acordo sob medida é um investimento na continuidade da empresa.
+@ Quer montar ou revisar um acordo de sócios? Tire suas dúvidas com um especialista da RDA Advogados.
+
+=== acordo-de-socios-sinais-de-que-e-hora-de-revisar
+> **Um acordo de sócios não é um documento para guardar na gaveta.** A empresa muda, os sócios mudam, a lei muda, e o acordo precisa acompanhar.
+## Sinais de que é hora de revisar
+- A empresa cresceu, mudou de atividade ou abriu novas unidades.
+- Entrou ou vai entrar um investidor, ou um novo sócio.
+- Um sócio quer sair, ou está se afastando da operação.
+- A distribuição de lucros e as retiradas mudaram de padrão.
+- Houve mudança na lei, como a tributação de dividendos a partir de 2026.
+- Surgiram conflitos que o acordo não resolve.
+## O que verificar na revisão
+Veja se as regras de decisão ainda fazem sentido, se os critérios de avaliação continuam adequados, se as cláusulas de saída funcionam e se o acordo está alinhado ao contrato social. Se houver sócios novos, é preciso que eles tenham aderido formalmente.
+## Quando fazer
+O melhor momento é antes de uma mudança importante, como entrada de capital, venda ou sucessão. Revisar com calma custa menos do que corrigir no meio de uma disputa.
+? Com que frequência revisar o acordo?
+! Não há prazo único. É prudente revisar a cada mudança relevante e, de qualquer forma, periodicamente.
+? Preciso refazer tudo?
+! Nem sempre. Muitas vezes bastam aditivos pontuais, desde que assinados por todos.
+~ Um acordo atualizado protege a empresa no momento em que ela mais precisa.
+@ Seu acordo de sócios está desatualizado? Tire suas dúvidas com um especialista da RDA Advogados.

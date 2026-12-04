@@ -1,0 +1,194 @@
+=== registro-de-marca-no-inpi-o-passo-a-passo-completo
+> **O registro de marca no INPI segue etapas bem definidas, e conhecê-las ajuda a planejar tempo, custo e riscos.** O processo é eletrônico, mas exige atenção em cada fase.
+## Antes do pedido
+Faça uma busca de anterioridade, para saber se já existe marca igual ou parecida no seu ramo. Defina também o tipo de marca (nominativa, figurativa ou mista) e a classe, que indica os produtos ou serviços que a marca vai identificar.
+## As etapas do processo
+- Depósito do pedido no sistema do INPI, com pagamento da taxa por classe.
+- Exame formal: se houver exigência de forma, o prazo de resposta é curto.
+- Publicação do pedido na Revista da Propriedade Industrial.
+- Prazo de 60 dias para que terceiros apresentem oposição.
+- Exame de mérito: o INPI analisa se a marca pode ser registrada.
+- Decisão: deferimento ou indeferimento. Do indeferimento cabe recurso em 60 dias.
+- Pagamento da retribuição de concessão e emissão do certificado.
+## O que acompanhar
+Todas as movimentações são publicadas na Revista da Propriedade Industrial. Perder um prazo pode levar ao arquivamento do pedido. Por isso, o acompanhamento regular é parte do processo.
+? Quanto tempo o processo leva?
+! Levantamentos recentes apontam em torno de 14 a 20 meses para pedidos sem oposição, e mais quando há oposição. Veja o artigo sobre prazos.
+? Posso usar a marca antes do registro?
+! Pode, mas sem a garantia do registro. Se outra pessoa registrar antes, você pode ter de disputar.
+~ Um bom começo, com busca e escolha certa de classe, evita retrabalho.
+@ Quer registrar a marca da sua empresa? Tire suas dúvidas com um especialista da RDA Advogados.
+
+=== prazo-do-registro-de-marca-no-inpi-quanto-tempo-leva
+> **O registro de marca no INPI leva, em média, mais de um ano. O prazo depende do exame, da fila e de eventual oposição.** Os números recentes mostram um cenário de transição.
+## Os números
+A análise do Tribunal de Contas da União indicou que o prazo médio de decisão para pedidos sem oposição subiu de 7 para 19 meses entre 2020 e 2025, e chegou a 34 meses com oposição. Outros levantamentos apontam algo entre 14 e 20 meses para pedidos sem oposição. O INPI tem trabalhado para reduzir o prazo e o estoque de pedidos.
+## O que influencia
+- Fila de exame: o volume de pedidos pendentes.
+- Oposição de terceiros, que alonga o processo.
+- Exigências formais ou de mérito.
+- Existência de pedidos anteriores parecidos, que podem suspender o exame.
+## Trâmite prioritário
+As Portarias 66 e 67 de 2026 ampliaram as hipóteses de trâmite prioritário, com cotas limitadas por quadrimestre. Vale conferir se o seu caso se enquadra, e como apresentar o pedido.
+## Como se organizar
+Enquanto aguarda, o titular pode usar a marca com cuidado, mantendo provas do uso e acompanhando o processo. Planejar lançamentos considerando esse prazo evita surpresas.
+? O prazo é igual para todos?
+! Não. Depende da fila, do tipo de pedido e de oposições. Cada processo tem seu ritmo.
+? Posso acelerar o pedido?
+! Em algumas hipóteses, sim, pelo trâmite prioritário, mas com requisitos e cotas.
+~ Quanto antes o pedido é feito, mais cedo começa a contagem. Mas o pedido deve ser bem preparado.
+@ Quer planejar o registro da sua marca? Tire suas dúvidas com um especialista da RDA Advogados.
+
+=== notificacao-por-uso-de-marca-alheia-como-responder
+> **Receber uma notificação de uso indevido de marca não significa que você está errado, mas ignorá-la é um erro.** A resposta deve ser analisada com cuidado antes de ser enviada.
+## O que a notificação costuma pedir
+Geralmente, a empresa que notifica diz que possui o registro, afirma que você usa uma marca igual ou parecida e exige que você pare, retire o conteúdo e, às vezes, pague uma indenização. Há prazo para responder.
+## O que analisar antes
+- A empresa realmente tem o registro? Em qual classe e com qual abrangência?
+- A sua marca é igual ou semelhante, e para o mesmo tipo de produto ou serviço?
+- Você usava a marca antes, de boa-fé? A lei protege o uso anterior em algumas condições (artigo 129, parágrafo primeiro).
+- Existe risco real de confusão para o consumidor?
+## Como responder
+Uma resposta bem fundamentada pode negar a infração, propor ajuste, indicar coexistência ou negociar um acordo. Evite admitir culpa ou fornecer informações desnecessárias. Se o risco é real, é possível planejar a mudança de forma organizada.
+## O que não fazer
+Não ignore o prazo, não responda de forma agressiva e não apague provas. Guarde documentos que mostram desde quando você usa a marca.
+? A notificação tem força de ordem judicial?
+! Não. É um pedido extrajudicial. Mas pode ser o primeiro passo de uma ação.
+? Posso continuar usando a marca enquanto analiso?
+! Depende do risco. A análise inicial indica se é prudente continuar, ajustar ou suspender.
+~ Uma resposta pensada protege a sua marca e reduz risco de processo.
+@ Recebeu uma notificação sobre sua marca? Tire suas dúvidas com um especialista da RDA Advogados.
+
+=== nome-empresarial-marca-e-dominio-tres-protecoes-diferentes
+> **Nome empresarial, marca e domínio são três proteções diferentes, com órgãos diferentes e alcances diferentes.** Ter um não garante os outros dois.
+## Nome empresarial
+É o nome da empresa, registrado na Junta Comercial. Segundo o Código Civil (artigo 1.166), a inscrição garante o uso exclusivo do nome nos limites do Estado, e essa proteção pode ser estendida ao território nacional, na forma da lei. Ele identifica a empresa, e não o produto.
+## Marca
+É o sinal que identifica produtos ou serviços, registrado no INPI. O registro garante o uso exclusivo em todo o território nacional (Lei 9.279/1996, artigo 129), dentro da classe em que foi registrada.
+## Domínio
+É o endereço do site, registrado no Registro.br para o .br. Em geral, vale a regra de quem registra primeiro. Ter o domínio não dá direito de marca, e ter a marca não garante o domínio.
+- Nome empresarial: Junta Comercial, alcance estadual.
+- Marca: INPI, alcance nacional, por classe.
+- Domínio: Registro.br, endereço na internet.
+## Como combinar as três
+O ideal é pesquisar o nome nos três lugares antes de escolher, registrar a marca no INPI e garantir os domínios principais. Assim, a empresa evita conflitos e protege o investimento.
+? Se meu nome empresarial está registrado, estou protegido?
+! Apenas no que o nome empresarial cobre. Para proteger a marca nacionalmente, é preciso registrá-la no INPI.
+? Posso perder um domínio para o titular da marca?
+! Há mecanismos para disputas de domínio. Quem tem marca registrada tem uma base forte para reivindicar.
+~ Proteger as três camadas é um investimento pequeno diante do risco de trocar de nome depois.
+@ Quer proteger nome, marca e domínio? Tire suas dúvidas com um especialista da RDA Advogados.
+
+=== busca-de-anterioridade-por-que-fazer-antes-do-pedido
+> **A busca de anterioridade verifica se já existe marca igual ou parecida antes de você investir no seu pedido.** É a etapa que mais evita surpresa e prejuízo.
+## O que é
+É uma pesquisa na base do INPI para identificar marcas já registradas ou em análise que possam colidir com a sua. A análise considera a grafia, o som, o sentido e a classe de produtos ou serviços. Uma marca pode ser barrada mesmo sem ser idêntica, se for parecida a ponto de gerar confusão.
+## Por que fazer antes do pedido
+Os pedidos indeferidos não devolvem as taxas, e o prazo de análise é longo. Descobrir o conflito só depois do indeferimento significa perder tempo e dinheiro, e talvez já ter investido em embalagens, site e publicidade.
+## O que a busca mostra
+- Marcas idênticas ou semelhantes na mesma classe ou em classes afins.
+- Pedidos em andamento que podem ter prioridade.
+- Risco aproximado de oposição.
+## Limites
+A busca reduz o risco, mas não elimina. A decisão final é do INPI, e outros fatores, como oposições, podem surgir. Por isso, a interpretação do resultado importa tanto quanto a pesquisa.
+? Posso fazer a busca sozinho?
+! Pode consultar a base, mas interpretar semelhanças e classes exige experiência.
+? A busca garante o registro?
+! Não. Ela diminui o risco, mas a decisão é do INPI.
+~ Uma busca bem feita pode salvar meses de espera por um pedido condenado.
+@ Quer pesquisar antes de registrar? Tire suas dúvidas com um especialista da RDA Advogados.
+
+=== outra-empresa-registrou-o-seu-nome-caminhos-possiveis
+> **Se outra empresa registrou um nome igual ao seu, há caminhos possíveis. O melhor depende de o pedido estar em análise ou já ter sido concedido.** O prazo para agir é curto.
+## Se o pedido ainda está em análise
+Você pode apresentar oposição em até 60 dias da publicação do pedido na Revista da Propriedade Industrial. Se o seu pedido é anterior, também é possível argumentar pela prioridade.
+## Se o registro já foi concedido
+- Processo administrativo de nulidade no INPI, que deve ser requerido no prazo de 180 dias contados da expedição do certificado (Lei 9.279/1996, artigo 169).
+- Ação judicial de nulidade, na Justiça Federal, com prazo de prescrição de cinco anos.
+- Pedido de reconhecimento do direito de precedência, se você usava a marca antes, de boa-fé (artigo 129, parágrafo primeiro).
+## Outras medidas
+Dependendo do caso, também é possível discutir concorrência desleal, quando a outra empresa se aproveita da sua clientela, e negociar a coexistência ou a compra da marca.
+## O primeiro passo
+Reúna provas de uso: notas fiscais, publicidade, site, redes sociais e contratos com datas. Elas mostram desde quando você usa o nome, e orientam a estratégia.
+? Perdi o prazo da oposição. É o fim?
+! Não necessariamente. Há outras vias, como a nulidade, mas com requisitos e prazos próprios.
+? Posso continuar usando o nome?
+! Depende da situação. A análise do risco é importante antes de decidir.
+~ Agir cedo amplia as opções. Quanto mais tempo passa, mais difícil.
+@ Alguém registrou o seu nome? Tire suas dúvidas com um especialista da RDA Advogados.
+
+=== classes-de-nice-como-escolher-a-classe-da-sua-marca
+> **As classes de Nice organizam os produtos e serviços em 45 grupos, e a escolha da classe define o alcance da proteção da sua marca.** Escolher mal pode deixar o seu negócio sem cobertura.
+## O que são
+A Classificação de Nice é um sistema internacional usado pelo INPI. As classes de 1 a 34 reúnem produtos, e as de 35 a 45 reúnem serviços. O registro vale para a classe, ou classes, em que você o pediu.
+## Como escolher
+Pense no que a sua empresa realmente vende ou faz, e também no que pretende fazer nos próximos anos. Consulte a lista de produtos e serviços de cada classe e escolha a especificação que descreve o seu negócio.
+- Uma loja de roupas costuma usar classes de vestuário e de comércio.
+- Uma consultoria usa classes de serviços.
+- Uma empresa com produto e serviço pode precisar de mais de uma classe.
+## Cuidados
+A classe não deve ser ampla demais, porque aumenta o risco de oposição, nem estreita demais, porque deixa o negócio descoberto. A especificação precisa descrever com precisão o que você faz. Cada classe gera uma taxa própria.
+? Posso mudar a classe depois?
+! Alterar o escopo depois do depósito é limitado. Em geral, é preciso um novo pedido.
+? Um registro vale para todas as classes?
+! Não. Vale para as classes pedidas, salvo marcas de alto renome ou notoriamente conhecidas, com proteção especial.
+~ Acertar a classe é tão importante quanto escolher o nome.
+@ Quer definir a classe da sua marca? Tire suas dúvidas com um especialista da RDA Advogados.
+
+=== marca-em-mais-de-uma-classe-quando-vale-a-pena
+> **Registrar a marca em mais de uma classe vale a pena quando o negócio atua, ou vai atuar, em atividades diferentes.** A decisão deve equilibrar proteção e custo.
+## Quando faz sentido
+- A empresa vende produtos e presta serviços relacionados.
+- Há planos de expansão para novos segmentos.
+- O mercado tem concorrentes ou terceiros que podem usar o nome em áreas próximas.
+- A marca é um ativo central, como em franquias e em e-commerce.
+## Quando talvez não precise
+Se a empresa atua em um único segmento e não pretende mudar, uma classe pode ser suficiente. Registrar em classes que você não usa e não pretende usar aumenta custos e pode gerar disputas sem benefício.
+## Atenção ao uso
+Registros que não são usados por cinco anos podem sofrer pedido de caducidade (artigo 143 da Lei 9.279/1996). Isso reforça que o registro deve acompanhar o uso real do negócio.
+## Como decidir
+Faça um mapa da atividade atual e dos próximos dois ou três anos. Priorize as classes centrais e avalie as complementares conforme o orçamento e o risco.
+? Cada classe custa uma taxa?
+! Sim. A retribuição do INPI é cobrada por classe. Os valores e descontos constam na tabela oficial.
+? Posso registrar depois em outras classes?
+! Pode, mas outra pessoa pode ter registrado antes. A proteção só vale a partir do pedido.
+~ O planejamento das classes é uma decisão de estratégia, não só de formulário.
+@ Quer planejar as classes da sua marca? Tire suas dúvidas com um especialista da RDA Advogados.
+
+=== abrangencia-do-registro-de-marca-vale-em-todo-o-brasil
+> **Sim, o registro de marca no INPI vale em todo o território nacional, mas só para a classe em que foi concedido.** E não vale no exterior.
+## O que a lei diz
+A Lei 9.279/1996 (artigo 129) estabelece que a propriedade da marca se adquire pelo registro validamente expedido, assegurando ao titular o uso exclusivo em todo o território nacional. Diferente do nome empresarial, que é protegido em regra no âmbito do Estado, a marca tem alcance nacional.
+## Limites do registro
+- Vale para as classes de produtos ou serviços pedidas.
+- Não vale em outros países: cada país tem o seu sistema.
+- Existem proteções especiais para marcas de alto renome e para marcas notoriamente conhecidas, que vão além da classe.
+## Proteção no exterior
+O Brasil integra o Protocolo de Madri, que facilita o pedido internacional a partir do registro nacional. Quem pretende vender ou fazer parcerias fora do país deve planejar a proteção nos mercados de interesse.
+## Como usar essa proteção
+O registro permite notificar quem usa a marca sem autorização, pedir a retirada de conteúdo e fortalecer o negócio em negociações. Mas é preciso usar a marca de forma efetiva e acompanhar possíveis violações.
+? Meu registro vale em outros países?
+! Não. Para proteger fora do Brasil, é preciso pedir nos países de interesse ou pelo sistema internacional.
+? O registro vale para qualquer atividade?
+! Apenas para a classe pedida, e para produtos afins. Marcas de alto renome têm proteção mais ampla.
+~ Conhecer o alcance do registro evita falsa sensação de proteção.
+@ Quer entender o alcance da sua marca? Tire suas dúvidas com um especialista da RDA Advogados.
+
+=== duracao-do-registro-de-marca-e-como-renovar
+> **O registro de marca dura 10 anos e pode ser renovado por períodos iguais, indefinidamente.** Mas é preciso pedir a renovação no prazo certo.
+## O prazo de validade
+Segundo a Lei 9.279/1996 (artigo 133), o registro vigora por 10 anos, contados da data da concessão, e pode ser prorrogado por períodos iguais e sucessivos.
+## Quando pedir a renovação
+O pedido deve ser feito durante o último ano de vigência do registro. Se o prazo for perdido, ainda é possível pedir nos seis meses seguintes ao término, mediante pagamento adicional. Se esse prazo também passar, o registro se extingue.
+## O que acompanhar
+- A data de concessão, que define o vencimento.
+- Lembretes de prazo com antecedência.
+- O pagamento da retribuição de prorrogação.
+## Atenção ao uso
+Marca registrada que não é usada por cinco anos ou mais pode ser alvo de pedido de caducidade. Por isso, manter o uso efetivo e guardar provas é tão importante quanto renovar.
+? E se eu esquecer de renovar?
+! Há a janela de seis meses com pagamento adicional. Passada essa janela, perde-se o registro.
+? A renovação exige novo exame?
+! Em geral, não há novo exame de mérito. É um procedimento de prorrogação.
+~ Um calendário de prazos de marca evita perder um ativo valioso por distração.
+@ Quer cuidar dos prazos da sua marca? Tire suas dúvidas com um especialista da RDA Advogados.

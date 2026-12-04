@@ -1,0 +1,234 @@
+=== exclusao-de-socio-quando-e-possivel-e-como-funciona
+> **Excluir um sócio é possível, mas não é um ato de vontade da maioria.** A lei exige motivo grave, previsão em contrato em alguns casos e respeito ao direito de defesa. Quem pula essas etapas corre o risco de ver a exclusão anulada.
+## Quando a lei permite a exclusão
+Nas sociedades limitadas, existem dois caminhos principais. O primeiro é o judicial: a sociedade pede à Justiça a exclusão de um sócio que tenha cometido falta grave ou que tenha se tornado incapaz (artigo 1.030 do Código Civil). O segundo é o extrajudicial: os sócios que representam mais da metade do capital podem excluir um sócio minoritário que esteja pondo em risco a continuidade da empresa, desde que isso esteja previsto no contrato social (artigo 1.085).
+## Como funciona a exclusão extrajudicial
+Não basta votar. O sócio precisa ser convocado para uma reunião específica, saber qual é a acusação e ter a chance de se defender. A decisão deve ser formalizada em alteração contratual e levada à Junta Comercial.
+- A previsão de exclusão por justa causa precisa estar no contrato social.
+- O motivo deve ser concreto, como atos que prejudicam a empresa, e não simples divergência de opinião.
+- A convocação e a ata devem registrar o direito de defesa.
+## O que acontece depois
+O sócio excluído não perde o que investiu. Ele tem direito à apuração de haveres, ou seja, ao valor da sua participação na data da saída. Esse cálculo é frequentemente o ponto mais disputado, e vale ser discutido antes de a exclusão ser votada.
+? A maioria pode excluir qualquer sócio que discorda das decisões?
+! Não. Divergir não é falta grave. A exclusão exige justa causa, previsão contratual (no caso extrajudicial) e procedimento com direito de defesa.
+? Quem exclui um sócio precisa pagar a parte dele?
+! Sim. A exclusão não confisca a participação. O sócio tem direito aos haveres, calculados conforme o contrato ou, na falta de regra, conforme a lei.
+~ Cada caso tem um contrato, um histórico e um risco diferentes. Antes de convocar a reunião, vale ter a análise de um advogado para que a exclusão resista a uma contestação.
+@ Existe um conflito grave com um sócio na sua empresa? Tire suas dúvidas com um especialista da RDA Advogados.
+
+=== contrato-social-e-acordo-de-socios-nao-sao-a-mesma-coisa
+> **O contrato social organiza a empresa perante o mundo. O acordo de sócios organiza a relação entre os sócios, e muita coisa só funciona se estiver no acordo.** Confundir os dois é um dos erros mais comuns em empresas em crescimento.
+## O que é o contrato social
+É o documento registrado na Junta Comercial. Ele define o nome da empresa, o objeto, o capital, quem são os sócios, quem administra e como os lucros são divididos. É público: qualquer pessoa pode consultar. Por isso, não é o lugar certo para regras mais sensíveis.
+## O que é o acordo de sócios
+É um contrato privado entre os sócios. Ele trata do que o contrato social normalmente não detalha: como resolver impasses, quando um sócio pode sair, quanto vale a parte dele, quem pode vender e para quem, regras de não concorrência e entrada de investidores.
+- No contrato social ficam os dados básicos e públicos da empresa.
+- No acordo de sócios ficam as regras de convivência e de saída.
+- Em sociedades anônimas, o acordo de acionistas tem previsão na Lei 6.404 (artigo 118) e pode vincular a própria companhia, se arquivado na sede.
+## Por que os dois precisam conversar
+Se o acordo diz uma coisa e o contrato social diz outra, o conflito aparece na hora errada. O ideal é que os dois sejam escritos em conjunto e revistos sempre que a empresa mudar.
+? Posso ter só o contrato social?
+! Pode, mas ele cobre pouco do que costuma gerar briga entre sócios. O acordo existe justamente para antecipar esses cenários.
+? O acordo de sócios precisa ser registrado na Junta?
+! Em sociedade limitada, não é obrigatório. Em sociedade anônima, para valer perante a companhia, deve ser arquivado na sede.
+~ Se a sua empresa tem mais de um sócio e só o contrato social, há um espaço de risco que um bom acordo fecha.
+@ Sua empresa tem sócios e só o contrato social? Tire suas dúvidas com um especialista da RDA Advogados.
+
+=== venda-conjunta-entre-socios-quem-vende-junto-e-quem-e-levado
+> **Quando um sócio recebe uma oferta pela empresa, duas cláusulas definem quem vende e em que condições: o tag along e o drag along.** Sem elas, a negociação costuma virar disputa.
+## Tag along: o direito de vender junto
+É a cláusula que protege o sócio minoritário. Se o sócio majoritário vender a sua parte, o minoritário tem o direito de vender a dele pelas mesmas condições. Assim, ele não fica sozinho com um novo sócio que não escolheu.
+## Drag along: o direito de levar junto
+É a cláusula que protege quem quer vender a empresa inteira. Se o comprador exige 100% do negócio, os sócios que concordam com a venda podem obrigar os demais a vender também, nas mesmas condições.
+- No tag along, o minoritário escolhe sair junto.
+- No drag along, o minoritário é obrigado a sair junto.
+- Os dois dependem de previsão no acordo de sócios ou no contrato, em sociedades limitadas e anônimas fechadas.
+## O que definir antes
+O acordo deve dizer qual percentual aciona o drag along, qual preço mínimo vale, como as condições de pagamento são tratadas e se a mesma regra vale para todos os sócios. Se isso não estiver escrito, cada venda vira uma negociação do zero.
+? Todo sócio minoritário tem direito de vender junto?
+! Não automaticamente. Em geral, esse direito vem do acordo de sócios. A lei trata de regras específicas para alienação de controle em companhias abertas.
+? O drag along pode ser abusivo?
+! Pode, se for mal desenhado, por exemplo sem piso de preço. Por isso, a cláusula deve prever condições mínimas para proteger quem é levado.
+~ A venda da empresa é um momento em que cláusulas bem escritas fazem muita diferença no valor final e na paz entre os sócios.
+@ Pensa em vender a empresa ou receber uma proposta? Tire suas dúvidas com um especialista da RDA Advogados.
+
+=== saida-de-socio-como-calcular-o-valor-da-parte-dele
+> **O valor da parte de quem sai não é, em regra, o capital que ele colocou. É o que a participação vale hoje, apurado em um cálculo chamado apuração de haveres.** E é aí que a maioria das brigas começa.
+## O que diz a lei
+O Código Civil (artigo 1.031) determina que o valor da quota do sócio que sai seja apurado com base na situação patrimonial da empresa na data da saída, em balanço especialmente levantado. O Código de Processo Civil acrescenta que, quando o contrato não diz como calcular, o balanço deve considerar bens e direitos, inclusive os intangíveis, a preço de saída.
+## O que costuma entrar na conta
+- Ativos da empresa, como caixa, estoque, equipamentos e imóveis.
+- Ativos intangíveis, como marca, carteira de clientes e tecnologia.
+- Dívidas e contingências da empresa.
+- Lucros já apurados e ainda não distribuídos.
+## Como evitar a briga
+A melhor proteção é definir o critério no acordo de sócios antes de qualquer saída: qual método de avaliação, quem avalia, como o preço é pago e em quantas parcelas. Na falta de regra, a lei prevê pagamento em até 90 dias, mas as partes costumam negociar prazos diferentes.
+? O sócio que sai recebe só o que investiu?
+! Não necessariamente. Ele recebe o valor atual da participação, que pode ser maior ou menor do que o investido.
+? Quem faz o cálculo?
+! Se o contrato não definir, as partes combinam um avaliador ou, na Justiça, um perito nomeado pelo juiz.
+~ Um critério claro de avaliação, escrito com antecedência, evita anos de disputa na hora da saída.
+@ Precisa calcular a saída de um sócio? Tire suas dúvidas com um especialista da RDA Advogados.
+
+=== familia-na-sociedade-filhos-e-herdeiros-podem-ser-socios
+> **Filhos e herdeiros podem ser sócios, mas isso exige cuidado com a lei e com o contrato.** Quando o assunto não é planejado, a empresa pode ser pega de surpresa na morte de um sócio.
+## Filhos e menores como sócios
+Um menor pode ser sócio de uma empresa, em geral por meio de representante ou assistente, e a Junta Comercial costuma exigir que o capital esteja totalmente integralizado e que o menor não tenha poderes de administração. É uma estrutura usada em planejamento patrimonial e sucessório, mas precisa ser desenhada com atenção.
+## O que acontece quando um sócio morre
+Pelo Código Civil (artigo 1.028), em regra a sociedade liquida a quota do sócio falecido e paga o valor aos herdeiros. Isso muda se o contrato dispuser de outra forma, se os sócios optarem pela dissolução, ou se houver acordo com os herdeiros para que eles ingressem na sociedade.
+- Sem previsão, os herdeiros podem receber só dinheiro e não entrar como sócios.
+- Com previsão, o contrato pode permitir a entrada dos herdeiros em condições definidas.
+- Um acordo familiar pode organizar quem participa da gestão e quem apenas recebe lucros.
+## Planejamento antes do problema
+O caminho mais seguro é prever a sucessão no contrato social e no acordo de sócios, e coordenar isso com o planejamento patrimonial da família.
+? Meu filho herda automaticamente o lugar de sócio?
+! Não. A lei, na falta de cláusula, leva à liquidação da quota. A entrada do herdeiro depende do contrato ou de acordo.
+? Um menor pode administrar a empresa?
+! Não. O menor pode ser sócio, mas sem poderes de administração.
+~ Empresas familiares têm risco alto de conflito quando a sucessão não está escrita.
+@ Quer organizar a entrada da família na sociedade? Tire suas dúvidas com um especialista da RDA Advogados.
+
+=== vesting-para-socios-novos-como-funciona-na-pratica
+> **Vesting é uma regra em que o sócio novo ganha a participação aos poucos, conforme cumpre o tempo e as metas combinadas.** Serve para proteger a empresa de quem entra com promessa grande e sai cedo.
+## Como funciona
+Em vez de receber 100% da participação no primeiro dia, o sócio passa a ter direito a ela em parcelas, ao longo de um período. Um desenho comum prevê um período inicial mínimo de permanência (o chamado cliff) e depois a liberação gradual.
+## Cláusulas que acompanham o vesting
+- Boa saída e má saída (good leaver e bad leaver): quem sai por motivos aceitáveis leva mais do que quem sai por falta grave.
+- Preço de recompra: como a empresa ou os sócios recompram a parte não adquirida.
+- Metas: se o vesting depende de tempo, de resultado ou dos dois.
+## Cuidados
+O vesting é um contrato, não uma figura prevista com detalhes na lei. Por isso, precisa ser claro: sem definição de preço, de prazo e de motivos de saída, vira fonte de conflito. Vale também olhar o impacto tributário e o risco trabalhista, quando o sócio atua como se fosse empregado.
+? Vesting vale para qualquer empresa?
+! Pode ser usado em empresas de qualquer porte, mas é mais comum em startups e em negócios em que o sócio novo contribui com trabalho.
+? O que acontece com a parte que ainda não foi adquirida se o sócio sair?
+! Depende do contrato. Em regra, a parte não adquirida volta para a empresa ou para os sócios, pelo preço definido.
+~ Um vesting bem redigido evita que a empresa fique com um sócio ausente dono de uma fatia grande.
+@ Vai trazer um sócio novo? Tire suas dúvidas com um especialista da RDA Advogados.
+
+=== acordo-de-socios-o-que-e-e-quando-a-empresa-precisa-de-um
+> **O acordo de sócios é o contrato em que os sócios combinam, com antecedência, como decidir, como sair e como resolver conflitos.** Toda empresa com mais de um sócio se beneficia de um, e algumas dependem dele.
+## O que ele costuma regular
+- Como são tomadas as decisões importantes e quem tem voto de peso.
+- Como e para quem os sócios podem vender suas partes.
+- Regras de entrada e de saída, inclusive o cálculo do valor.
+- Não concorrência e confidencialidade.
+- Como resolver impasses, por mediação, arbitragem ou outro caminho.
+## Quando ele é mais necessário
+Há momentos em que o acordo deixa de ser opcional na prática: quando a empresa tem sócios com participações diferentes, quando há sócio que trabalha e outro que só investe, quando um investidor vai entrar ou quando a família participa do negócio.
+## Quando fazer
+O melhor momento é no começo, quando os sócios ainda estão alinhados. Fazer depois que o conflito surge é possível, mas bem mais difícil, porque cada lado já tem um interesse a proteger.
+? Empresa pequena precisa de acordo de sócios?
+! Quanto menor a empresa, mais cada sócio pesa. O acordo costuma ser ainda mais útil, e pode ser simples.
+? O acordo substitui o contrato social?
+! Não. O contrato social continua sendo o documento registrado da empresa. O acordo o complementa.
+~ Um acordo escrito sob medida custa muito menos do que um conflito sem regras.
+@ Quer organizar a relação entre os sócios da sua empresa? Tire suas dúvidas com um especialista da RDA Advogados.
+
+=== acordo-de-socios-precisa-de-registro-e-quem-pode-ve-lo
+> **Em sociedade limitada, o acordo de sócios não precisa ser registrado para valer entre as partes. Mas o registro pode ser importante para valer perante terceiros.** A resposta depende do tipo de sociedade.
+## Sociedade limitada
+O acordo é um contrato privado. Vale entre os sócios que o assinaram, mesmo sem registro. O que não vale é o acordo contrariar a lei ou o contrato social: regras que precisam constar do contrato social devem ser refletidas nele.
+## Sociedade anônima
+A Lei das S.A. (artigo 118) prevê que o acordo de acionistas, quando arquivado na sede da companhia, passa a ser observado por ela. Isso inclui regras sobre compra e venda de ações, preferência e voto.
+## Quem pode ver o acordo
+- Os sócios que assinaram, sempre.
+- Terceiros, em regra, só se o acordo for arquivado ou levado a conhecimento deles.
+- O Judiciário, se o acordo for juntado em um processo.
+## Para dar segurança
+Muitos acordos preveem cláusula de confidencialidade e guardam a versão assinada com data certa. O registro em cartório de títulos e documentos pode ajudar a comprovar a data e a existência do documento.
+? O acordo precisa constar na Junta Comercial?
+! Em sociedade limitada, não é obrigatório. O que precisa constar no contrato social deve estar lá.
+? Um terceiro pode exigir o acordo?
+! Em regra, não. Mas o acordo pode ser exigido em processo judicial, se for relevante.
+~ A forma de guardar e de dar publicidade ao acordo depende do tipo de empresa e do que os sócios querem proteger.
+@ Tem dúvidas sobre como formalizar o acordo? Tire suas dúvidas com um especialista da RDA Advogados.
+
+=== empresa-com-dois-socios-tambem-precisa-de-acordo
+> **Com dois sócios, o risco é o empate.** Sem regras sobre como resolver um impasse, qualquer discordância séria pode paralisar a empresa.
+## O problema do 50 a 50
+Quando cada sócio tem metade, nenhum tem a maioria. Muitas decisões, pela lei, exigem mais da metade do capital. Se os dois discordam, a empresa trava: ninguém consegue aprovar a decisão, e ninguém consegue sair sem briga.
+## O que o acordo pode prever
+- Voto de qualidade para um dos sócios em certas matérias.
+- Mediação ou arbitragem para decidir impasses.
+- Cláusulas de saída, como a oferta de compra entre sócios, em que um propõe um preço e o outro escolhe comprar ou vender.
+- Prazos e formas de pagamento da parte de quem sai.
+## Por que não esperar
+No começo, os sócios tendem a concordar em tudo e a achar que nunca vão brigar. O acordo é o melhor presente para esse momento, porque as regras são feitas sem pressão.
+? Vale a pena ter um acordo se somos amigos?
+! Sim. O acordo protege a amizade, porque define as regras antes de existir um conflito.
+? O que acontece sem acordo se os dois discordam?
+! A empresa pode ficar paralisada, e a saída pode exigir negociação difícil ou, em último caso, o Judiciário.
+~ Quem tem dois sócios tem mais motivo para escrever as regras, não menos.
+@ Tem dois sócios e nenhum acordo? Tire suas dúvidas com um especialista da RDA Advogados.
+
+=== socio-que-parou-de-trabalhar-como-a-empresa-deve-agir
+> **O sócio que parou de trabalhar continua sendo sócio.** A empresa não pode simplesmente ignorá-lo, mas tem caminhos legítimos para reorganizar a relação.
+## Primeiro, entenda o que foi combinado
+Em muitas sociedades, um sócio contribui com dinheiro e outro com trabalho. Se o contrato ou o acordo previa a dedicação do sócio, o descumprimento pode ser tratado. Se nada foi escrito, a discussão é mais difícil.
+## Caminhos possíveis
+- Conversa e ajuste: redefinir funções, retirada e participação.
+- Alteração do acordo ou do contrato, se o sócio concordar.
+- Aplicação das regras de vesting ou de saída, se existirem.
+- Exclusão por justa causa, quando prevista e quando a conduta realmente põe a empresa em risco.
+## Cuidados
+Não reduza o que o sócio recebe nem o afaste sem fundamento escrito, porque isso pode gerar ação judicial. E se o sócio trabalha com subordinação e salário, existe também risco trabalhista a observar.
+? A empresa pode parar de pagar o sócio ausente?
+! Depende do que foi combinado. Retirada de pró-labore e lucros têm regras diferentes, e cortar sem base pode ser contestado.
+? Dá para excluir o sócio por abandono?
+! Pode ser possível em casos graves e com previsão, mas exige procedimento e prova. Um erro pode anular o ato.
+~ O melhor caminho depende do contrato, dos fatos e da relação entre os sócios.
+@ Tem um sócio que deixou de participar? Tire suas dúvidas com um especialista da RDA Advogados.
+
+=== entrada-de-investidor-o-que-muda-no-quadro-societario
+> **Quando um investidor entra, a empresa ganha capital, mas os sócios atuais dividem o controle e passam a seguir regras novas.** O ponto central é saber quanto da empresa vale o aporte e que direitos o investidor recebe.
+## As formas de entrada
+O investidor pode entrar como sócio, comprando parte das quotas ou subscrevendo novas quotas em aumento de capital. Também existem formas contratuais, como o mútuo conversível, em que o dinheiro entra como empréstimo e pode virar participação depois. O marco legal das startups (Lei Complementar 182/2021) prevê ainda o aporte de investidor-anjo por contrato de participação, sem que ele seja sócio.
+## O que muda
+- Os sócios atuais ficam com percentual menor (diluição).
+- O investidor costuma pedir direitos: voto em temas importantes, informação, preferência e saída conjunta.
+- A empresa passa por uma análise jurídica e financeira (due diligence).
+## Antes de assinar
+Vale alinhar com os sócios o valor da empresa, o que o investidor recebe e quais decisões passam a exigir a aprovação dele. O acordo de sócios e o contrato de investimento precisam conversar entre si.
+? O investidor vira administrador da empresa?
+! Não necessariamente. Ele pode ser apenas sócio, com direitos de voto em certos temas.
+? Quanto da empresa o investidor leva?
+! Depende do valor atribuído à empresa e do tamanho do aporte. Esse número é negociado.
+~ Cada rodada tem consequências que duram anos. Vale revisar os documentos antes de assinar.
+@ Vai receber um investidor? Tire suas dúvidas com um especialista da RDA Advogados.
+
+=== nao-concorrencia-entre-socios-clausula-e-prazo-de-validade
+> **Uma cláusula de não concorrência pode impedir o sócio de abrir um negócio concorrente depois de sair, mas só vale se for razoável.** Prazo, território e atividade precisam ter limite.
+## Para que serve
+Quem sai da empresa conhece clientes, preços e estratégias. A cláusula protege a empresa de ser concorrida imediatamente por esse ex-sócio, usando o que aprendeu lá dentro.
+## Quando ela costuma ser aceita
+No Brasil, não há uma regra fechada para o prazo, e os tribunais analisam cada caso. A tendência é aceitar a cláusula quando ela é razoável.
+- Prazo limitado, e não eterno.
+- Área geográfica definida.
+- Atividade específica, e não qualquer atividade.
+- Contrapartida, como o valor recebido pela saída.
+## Riscos de excesso
+Uma cláusula que proíbe o sócio de trabalhar em qualquer área, em qualquer lugar e por tempo indefinido tende a ser considerada abusiva e pode ser reduzida ou anulada pela Justiça.
+? Existe um prazo máximo na lei?
+! Não há prazo fixo previsto em lei para sócios. A razoabilidade é avaliada no caso concreto.
+? O sócio pode ser punido por descumprir?
+! Pode, se o contrato previr multa e se a cláusula for válida. Por isso, o texto precisa ser bem escrito.
+~ Uma cláusula equilibrada é mais útil do que uma cláusula dura que não se sustenta.
+@ Quer proteger sua empresa de um ex-sócio concorrente? Tire suas dúvidas com um especialista da RDA Advogados.
+
+=== socio-majoritario-ate-onde-pode-decidir-sozinho
+> **Ter a maioria do capital dá poder, mas não dá poder para tudo.** Algumas decisões exigem quórum maior, e o majoritário também tem deveres com a empresa e com os minoritários.
+## O que a maioria decide
+O Código Civil define quóruns diferentes conforme o tipo de decisão. Em geral, decisões do dia a dia exigem maioria, e alterações importantes, como mudar o contrato social, fundir ou dissolver a empresa, exigem percentuais maiores do capital. O contrato pode estabelecer regras próprias dentro dos limites da lei.
+## O que a maioria não pode fazer
+- Alterar regras para prejudicar o minoritário sem justificativa.
+- Usar a empresa em benefício próprio, em prejuízo dos demais.
+- Excluir ou esvaziar o minoritário fora das regras da lei.
+- Aprovar distribuição de lucros que contrariem o contrato ou a lei.
+## Proteção do minoritário
+Os minoritários podem pedir informações, questionar decisões e, em casos graves, buscar a Justiça. Também podem proteger-se por cláusulas de acordo de sócios, como voto qualificado em certas matérias.
+? O sócio majoritário pode decidir tudo sozinho?
+! Não. Há matérias que exigem quórum maior ou o consentimento dos demais, conforme a lei e o contrato.
+? O que pode fazer o sócio minoritário prejudicado?
+! Pode notificar, pedir contas e, se necessário, buscar a Justiça. As medidas dependem do tipo de abuso.
+~ O equilíbrio entre maioria e minoria é melhor quando está escrito no contrato.
+@ Tem dúvidas sobre o poder dos sócios na sua empresa? Tire suas dúvidas com um especialista da RDA Advogados.
