@@ -1,5 +1,5 @@
 User-agent: *
 Allow: /
-Disallow: /links/
+Disallow: /linktree/
 
 Sitemap: https://www.rdaadvogados.com/sitemap.xml
