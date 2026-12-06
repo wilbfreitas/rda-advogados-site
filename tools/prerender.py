@@ -9,8 +9,9 @@ class H(http.server.SimpleHTTPRequestHandler):
             data=open(ROOT+'/src/index.html','rb').read()
             self.send_response(200); self.send_header('Content-Type','text/html; charset=utf-8'); self.send_header('Content-Length',str(len(data))); self.end_headers(); self.wfile.write(data); return
         return super().do_GET()
-srv=socketserver.TCPServer(('127.0.0.1',8766),H); threading.Thread(target=srv.serve_forever,daemon=True).start()
-base='http://127.0.0.1:8766'
+socketserver.TCPServer.allow_reuse_address=True
+srv=socketserver.TCPServer(('127.0.0.1',8791),H); threading.Thread(target=srv.serve_forever,daemon=True).start()
+base='http://127.0.0.1:8791'
 with sync_playwright() as p:
     b=p.chromium.launch(); pg=b.new_page(viewport={'width':1280,'height':900}); errs=[]
     pg.on('pageerror',lambda e: errs.append(str(e)))

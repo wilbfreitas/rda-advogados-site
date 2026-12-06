@@ -1152,7 +1152,7 @@ function route(){
   if(v!=='post'&&v!=='area')document.title=titles[v];
   var DESC={inicio:'Advocacia empresarial em Fortaleza desde 1987: acordo de sócios, tributário, registro de marca, contas da Meta bloqueadas e mais. Fale com um especialista.',blog:'Artigos sobre acordo de sócios, registro de marca no INPI e contas da Meta bloqueadas, em linguagem direta, por advogados empresariais de Fortaleza.',sobre:'Conheça a história, os sócios e a equipe da Rodrigues de Albuquerque Advogados Associados, advocacia empresarial em Fortaleza desde 1987.',dif:'Várias áreas em uma só equipe, decisão com segurança e linguagem simples: como a RDA atua na advocacia empresarial em Fortaleza.',sistema:'Sistema de design da RDA.'};
   var dsc=DESC[v];if(v==='area'&&AD[slug])dsc=(AMETA[slug]||{}).d||(AD[slug].sub+' Advocacia empresarial em Fortaleza. Fale com um especialista.');
-  if(v==='post'){var pp=POSTS.filter(function(x){return x.slug===slug})[0];if(pp&&BODY[slug]){var tx=BODY[slug].lede.replace(/<[^>]+>/g,'');if(tx.length>155){tx=tx.slice(0,152);tx=tx.slice(0,tx.lastIndexOf(' '))+'…';}dsc=tx;}}
+  if(v==='post'){var pp=POSTS.filter(function(x){return x.slug===slug})[0];if(pp&&BODY[slug]){var tx=BODY[slug].lede.replace(/<[^>]+>/g,''),ss=tx.split(/(?<=\.)\s+/),o='';ss.forEach(function(x){if((o+' '+x).trim().length<=155)o=(o+' '+x).trim();});if(!o){o=tx.slice(0,152);o=o.slice(0,o.lastIndexOf(' '))+'…';}dsc=o;}}
   setMeta(h,document.title,dsc||DESC.inicio);
   track('virtual_page_view',{page_path:'/'+(v==='inicio'?'':v==='post'?'blog/'+slug:v==='area'?'areas/'+slug:v),page_title:document.title});
   if(pending&&v==='inicio'){var t=document.getElementById(pending);pending=null;if(t)setTimeout(function(){t.scrollIntoView({behavior:'smooth'})},30);}

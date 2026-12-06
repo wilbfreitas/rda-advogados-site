@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Recuperação de conta da Meta bloqueada: de quanto tempo estamos falando | RDA Advogados</title>
-<meta name="description" content="Não existe prazo fixo para recuperar uma conta da Meta bloqueada. Há contas que voltam em dias e outras que levam meses, ou nunca voltam. O que dá para…">
+<meta name="description" content="Não existe prazo fixo para recuperar uma conta da Meta bloqueada. Há contas que voltam em dias e outras que levam meses, ou nunca voltam.">
 <link rel="canonical" href="https://www.rdaadvogados.com/blog/recuperacao-de-conta-da-meta-bloqueada-de-quanto-tempo-estam/">
 <meta name="theme-color" content="#0B1A50">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -14,9 +14,9 @@
 <link rel="manifest" href="/site.webmanifest">
 <meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta property="og:site_name" content="RDA Advogados">
 <meta property="og:title" content="Recuperação de conta da Meta bloqueada: de quanto tempo estamos falando | RDA Advogados">
-<meta property="og:description" content="Não existe prazo fixo para recuperar uma conta da Meta bloqueada. Há contas que voltam em dias e outras que levam meses, ou nunca voltam. O que dá para…">
+<meta property="og:description" content="Não existe prazo fixo para recuperar uma conta da Meta bloqueada. Há contas que voltam em dias e outras que levam meses, ou nunca voltam.">
 <meta property="og:url" content="https://www.rdaadvogados.com/blog/recuperacao-de-conta-da-meta-bloqueada-de-quanto-tempo-estam/"><meta property="og:image" content="https://www.rdaadvogados.com/og-meta.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Sócios da Rodrigues de Albuquerque Advogados, advocacia empresarial em Fortaleza">
-<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Recuperação de conta da Meta bloqueada: de quanto tempo estamos falando | RDA Advogados"><meta name="twitter:description" content="Não existe prazo fixo para recuperar uma conta da Meta bloqueada. Há contas que voltam em dias e outras que levam meses, ou nunca voltam. O que dá para…"><meta name="twitter:image" content="https://www.rdaadvogados.com/og-meta.jpg">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Recuperação de conta da Meta bloqueada: de quanto tempo estamos falando | RDA Advogados"><meta name="twitter:description" content="Não existe prazo fixo para recuperar uma conta da Meta bloqueada. Há contas que voltam em dias e outras que levam meses, ou nunca voltam."><meta name="twitter:image" content="https://www.rdaadvogados.com/og-meta.jpg">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"LegalService","name":"Rodrigues de Albuquerque Advogados Associados","alternateName":"RDA Advogados","url":"https://www.rdaadvogados.com/","logo":"https://www.rdaadvogados.com/icon-512.png","description":"Advocacia empresarial em Fortaleza desde 1987: acordo de sócios, tributário, registro de marca, contas da Meta bloqueadas e mais.","areaServed":{"@type":"Country","name":"Brasil"},"knowsAbout":["Acordo de sócios","Direito societário","Direito tributário","Registro de marca no INPI","Contas da Meta bloqueadas","Direito empresarial"],"image":"https://www.rdaadvogados.com/og.jpg","telephone":"+55 85 3035-2755","email":"contato@rdaadvogados.com","foundingDate":"1987","address":{"@type":"PostalAddress","streetAddress":"Av. Dom Luís, 500 - 1501, Aldeota","addressLocality":"Fortaleza","addressRegion":"CE","postalCode":"60160-230","addressCountry":"BR"},"sameAs":["https://www.instagram.com/rdaadvogados"]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
@@ -1152,7 +1152,7 @@ function route(){
   if(v!=='post'&&v!=='area')document.title=titles[v];
   var DESC={inicio:'Advocacia empresarial em Fortaleza desde 1987: acordo de sócios, tributário, registro de marca, contas da Meta bloqueadas e mais. Fale com um especialista.',blog:'Artigos sobre acordo de sócios, registro de marca no INPI e contas da Meta bloqueadas, em linguagem direta, por advogados empresariais de Fortaleza.',sobre:'Conheça a história, os sócios e a equipe da Rodrigues de Albuquerque Advogados Associados, advocacia empresarial em Fortaleza desde 1987.',dif:'Várias áreas em uma só equipe, decisão com segurança e linguagem simples: como a RDA atua na advocacia empresarial em Fortaleza.',sistema:'Sistema de design da RDA.'};
   var dsc=DESC[v];if(v==='area'&&AD[slug])dsc=(AMETA[slug]||{}).d||(AD[slug].sub+' Advocacia empresarial em Fortaleza. Fale com um especialista.');
-  if(v==='post'){var pp=POSTS.filter(function(x){return x.slug===slug})[0];if(pp&&BODY[slug]){var tx=BODY[slug].lede.replace(/<[^>]+>/g,'');if(tx.length>155){tx=tx.slice(0,152);tx=tx.slice(0,tx.lastIndexOf(' '))+'…';}dsc=tx;}}
+  if(v==='post'){var pp=POSTS.filter(function(x){return x.slug===slug})[0];if(pp&&BODY[slug]){var tx=BODY[slug].lede.replace(/<[^>]+>/g,''),ss=tx.split(/(?<=\.)\s+/),o='';ss.forEach(function(x){if((o+' '+x).trim().length<=155)o=(o+' '+x).trim();});if(!o){o=tx.slice(0,152);o=o.slice(0,o.lastIndexOf(' '))+'…';}dsc=o;}}
   setMeta(h,document.title,dsc||DESC.inicio);
   track('virtual_page_view',{page_path:'/'+(v==='inicio'?'':v==='post'?'blog/'+slug:v==='area'?'areas/'+slug:v),page_title:document.title});
   if(pending&&v==='inicio'){var t=document.getElementById(pending);pending=null;if(t)setTimeout(function(){t.scrollIntoView({behavior:'smooth'})},30);}
