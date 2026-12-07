@@ -755,7 +755,7 @@ form.cf{background:var(--bg);color:var(--ink);padding:32px;display:grid;gap:16px
       <p class="about-f">Advocacia empresarial em Fortaleza desde 1987.</p></div>
     <div><h4>Site</h4><ul><li><a data-go="inicio:areas">Áreas de atuação</a></li><li><a data-go="sobre">Sobre nós</a></li><li><a data-go="por-que-rda">Diferenciais</a></li><li><a data-go="blog">Blog</a></li></ul></div>
     <div><h4>Redes sociais</h4><ul id="foot-social"></ul></div>
-    <div><h4>Temas do blog</h4><ul><li><a data-blog="S">Acordo de sócios</a></li><li><a data-blog="M">Conta da Meta bloqueada</a></li><li><a data-blog="B">Registro de marca</a></li><li><a data-go="sistema">Sistema de design</a></li></ul></div>
+    <div><h4>Temas do blog</h4><ul><li><a data-blog="S">Acordo de sócios</a></li><li><a data-blog="M">Conta da Meta bloqueada</a></li><li><a data-blog="B">Registro de marca</a></li></ul></div>
   </div>
   <div class="legal"><p>© <span id="yr">2026</span> Rodrigues de Albuquerque Advogados Associados. Fortaleza, Ceará.</p>
 </div>
@@ -1249,6 +1249,6 @@ function col(t,k){return '<div><h4>'+t+'</h4>'+AORDER[k].map(function(s){return 
 m.innerHTML='<div class="mi">'+col('Por área do direito','direito')+col('Por modelo de negócio','negocio')+'<a class="all" data-go="inicio:areas" data-cta="menu_areas_todas">Ver todas as áreas</a></div>';
 function cur(){var h=curKey();[['nav-sobre','sobre'],['nav-dif','por-que-rda']].forEach(function(r){var e=document.getElementById(r[0]);if(e)e.setAttribute('aria-current',h===r[1]?'page':'false')});var a=document.getElementById('nav-areas');if(a)a.setAttribute('aria-current',h.indexOf('area-')===0?'page':'false')}
 window.addEventListener(PATHMODE?'popstate':'hashchange',cur);cur();})();</script>
-<script>(function(){var ul=document.getElementById('foot-social');if(!ul)return;[['Instagram',CONFIG.instagramUrl],['LinkedIn',CONFIG.linkedinUrl]].forEach(function(r){var li=document.createElement('li'),a=document.createElement('a');a.textContent=r[0];if(r[1]){a.href=r[1];a.target='_blank';a.rel='noopener';a.setAttribute('data-cta','social_'+r[0].toLowerCase())}else{a.setAttribute('aria-disabled','true');a.style.opacity='.6'}li.appendChild(a);ul.appendChild(li)})})();</script>
+<script>(function(){var ul=document.getElementById('foot-social');if(!ul)return;ul.innerHTML='';[['Instagram',CONFIG.instagramUrl],['LinkedIn',CONFIG.linkedinUrl]].forEach(function(r){var li=document.createElement('li'),a=document.createElement('a');a.textContent=r[0];if(r[1]){a.href=r[1];a.target='_blank';a.rel='noopener';a.setAttribute('data-cta','social_'+r[0].toLowerCase())}else{a.setAttribute('aria-disabled','true');a.style.opacity='.6'}li.appendChild(a);ul.appendChild(li)})})();</script>
 </body>
 </html>
