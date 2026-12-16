@@ -72,5 +72,7 @@ compose(base,'og.jpg','Advocacia empresarial','Advocacia empresarial em Fortalez
 compose(cover('img/g-tema-socios.jpg'),'og-socios.jpg','Acordo de sócios','Acordo de sócios para empresas','Saída de sócio, vesting e conflitos, explicados para o empresário.')
 compose(cover('img/g-tema-meta.jpg'),'og-meta.jpg','Contas da Meta','Conta da Meta bloqueada?','Caminhos administrativos e judiciais para recuperar Instagram e anúncios.')
 compose(cover('img/g-tema-marca.jpg'),'og-marca.jpg','Registro de marca','Registro de marca no INPI','Classes, prazos e proteção do nome da sua empresa.')
+compose(cover('img/g-area-tributario.jpg'),'og-tributario.jpg','Direito tributário','Dívida de imposto e tributário','Prescrição, renegociação e planejamento, em linguagem direta.')
+compose(cover('img/g-area-familiares.jpg'),'og-holding.jpg','Holding familiar','Holding familiar e sucessão','Quando vale a pena, quanto custa e quais as alternativas.')
 compose(cover('img/escritorio.jpg'),'og-areas.jpg','Áreas de atuação','Áreas de atuação para empresas','Societário, tributário, propriedade intelectual, internacional e mais.')
 compose(cover('img/escritorio-sala.jpg'),'og-blog.jpg','Blog RDA','Artigos para empresários','Sócios, marca e contas da Meta, em linguagem direta.')

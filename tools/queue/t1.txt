@@ -1,0 +1,218 @@
+=== Como reduzir impostos da empresa de forma legal
+% T 2026-12-16 C
+> **Reduzir imposto de forma legal se chama planejamento tributário: é escolher, entre os caminhos que a lei permite, o que custa menos.** Já deixar de pagar o que é devido, escondendo ou falseando informação, é sonegação e pode ser crime.
+## O que costuma entrar num planejamento
+- **Regime tributário:** Simples Nacional, lucro presumido ou lucro real. O melhor depende da margem, da folha e das despesas da empresa, e não do tamanho do faturamento sozinho.
+- **Créditos de tributos:** quem está no lucro real pode aproveitar créditos de PIS e Cofins e de outros tributos, que reduzem o valor a pagar.
+- **Enquadramento correto:** produto ou serviço classificado errado pode pagar mais imposto do que deveria.
+- **Incentivos e benefícios:** existem incentivos regionais, como os da Sudene no Nordeste, para quem se enquadra nos requisitos.
+- **Forma de remunerar os sócios:** a divisão entre pró-labore e distribuição de lucros muda o imposto de empresa e sócios.
+## Onde mora o risco
+O Fisco pode desconsiderar uma operação feita só para pagar menos imposto, sem motivo real de negócio. Notas sem operação, empresas de fachada e contratos que não refletem a realidade deixam o caso fora do planejamento e dentro da fraude. A pergunta de segurança é simples: a estrutura existiria mesmo sem a economia de imposto?
+## Por onde começar
+Um bom diagnóstico olha os últimos anos de apuração, o regime atual, os créditos não aproveitados e o que a empresa pretende fazer nos próximos anos. Mudanças de regime têm prazo, e algumas só valem a partir de janeiro.
+? Mudar de regime resolve?
+! Às vezes. Em outras, o ganho está em créditos, enquadramento ou na forma de distribuir lucros. É preciso fazer a conta.
+? Planejamento tributário é arriscado?
+! Quando se apoia em operações reais e documentadas, é um direito do contribuinte. O risco está em estruturas artificiais.
+~ Antes de mudar qualquer coisa, vale simular os números com base nos dados reais da empresa.
+@ Quer saber onde sua empresa pode pagar menos imposto com segurança? Tire suas dúvidas com um especialista da RDA Advogados.
+
+=== Prescrição de dívida de imposto: como contar os 5 anos
+% T 2026-12-16 C
+> **A cobrança de um tributo prescreve em cinco anos, contados da data em que o crédito é constituído de forma definitiva.** É o que diz o artigo 174 do Código Tributário Nacional. Mas a contagem tem marcos que pausam ou reiniciam o prazo, e é aí que a maioria das dúvidas aparece.
+## Quando o prazo começa
+O prazo começa quando o crédito está definitivamente constituído. Em tributos declarados pelo próprio contribuinte, como o Simples Nacional, a entrega da declaração já constitui o crédito, segundo a Súmula 436 do STJ. Quando o Fisco precisa fazer um lançamento, vale a data em que a decisão administrativa não admite mais recurso.
+## O que interrompe a prescrição
+O prazo volta a contar do zero em situações como:
+- o despacho do juiz que ordena a citação na execução fiscal;
+- o protesto judicial;
+- qualquer ato do devedor que reconheça a dívida, como um pedido de parcelamento.
+## O que suspende
+Enquanto durar, o prazo fica parado em casos como o parcelamento ativo, a discussão com depósito do valor, ou uma decisão que impeça a cobrança. Quando acaba a suspensão, o prazo segue de onde parou.
+## Prescrição e decadência não são a mesma coisa
+A decadência é o prazo do Fisco para **lançar** o tributo. A prescrição é o prazo para **cobrar** o que já foi lançado. Um débito pode estar livre de um e preso no outro.
+## Quando a prescrição extingue a dívida
+Reconhecida a prescrição, o crédito tributário se extingue. Mas ela precisa ser alegada e reconhecida, e o contribuinte deve comprovar as datas.
+? A prescrição vale automaticamente?
+! Ela ocorre com o tempo, mas precisa ser reconhecida pela administração ou pelo juiz. Sem isso, a dívida continua aparecendo.
+? Pedir parcelamento reinicia o prazo?
+! O pedido é um reconhecimento da dívida e interrompe a contagem. Por isso, vale conferir os prazos antes de negociar.
+~ Contar o prazo exige reunir datas de declaração, notificação, inscrição e citação.
+@ Tem uma dívida antiga com o Fisco? Tire suas dúvidas com um especialista da RDA Advogados.
+
+=== Dívida antiga com o governo: ainda preciso pagar?
+% T 2026-12-16 C
+> **Depende. Uma dívida antiga com o governo pode ter prescrito, mas isso não acontece sozinho e não vale para toda dívida.** O primeiro passo é descobrir em que fase ela está.
+## Três situações comuns
+- **Ainda não foi cobrada em juízo:** o prazo de cinco anos corre desde a constituição definitiva do crédito, com as pausas e interrupções previstas em lei.
+- **Há execução fiscal em andamento:** a ação interrompe a prescrição. Se o processo ficar parado, pode surgir a prescrição intercorrente.
+- **A dívida está parcelada:** enquanto o parcelamento é cumprido, o prazo fica suspenso.
+## Prescrição intercorrente
+Quando a Fazenda não encontra o devedor nem bens para penhorar, a execução é suspensa por um ano. Em seguida, começa a correr automaticamente um prazo de cinco anos. Se ele termina sem que a Fazenda localize bens, o juiz pode reconhecer a prescrição. Esse é o entendimento do STJ no Tema 566 dos recursos repetitivos, validado pelo STF.
+## O que a dívida antiga ainda provoca
+Enquanto não for resolvida, ela pode impedir certidão negativa, financiamentos e participação em licitações, e continuar a ser corrigida com juros. Por isso, "esquecer" a dívida raramente é uma boa estratégia.
+## Como descobrir a situação
+Consulte as pendências no e-CAC e no Regularize, da PGFN, e verifique se há processo no tribunal. Reúna datas de declaração, inscrição em dívida ativa, citação e parcelamentos.
+? Dívida de cinco anos já prescreveu?
+! Não necessariamente. Citação, parcelamento e outros eventos mudam a contagem.
+? Dá para pedir o reconhecimento da prescrição?
+! Sim, administrativamente ou no processo judicial, com prova das datas.
+~ Cada caso depende do histórico do débito, e o prazo pode ter mudado várias vezes.
+@ Quer saber se sua dívida já prescreveu? Tire suas dúvidas com um especialista da RDA Advogados.
+
+=== O governo está me cobrando: o que é CDA e execução fiscal
+% T 2026-12-16 C
+> **Quando o governo cobra um tributo na Justiça, o caminho é: dívida ativa, Certidão de Dívida Ativa (CDA) e execução fiscal.** Entender cada etapa mostra o que ainda dá para fazer e em quanto tempo.
+## Da cobrança ao processo
+- **Lançamento:** o Fisco constitui o crédito, ou o contribuinte o declara.
+- **Inscrição em dívida ativa:** se não paga, a dívida entra em lista da PGFN (União) ou da procuradoria do estado ou do município.
+- **CDA:** documento que resume a dívida e serve de base para a cobrança.
+- **Execução fiscal:** ação judicial regida pela Lei 6.830/1980.
+## Ao ser citado
+A empresa é chamada a pagar ou a garantir a dívida em cinco dias, com depósito, fiança bancária, seguro-garantia ou bens (artigo 8º da lei). Sem isso, pode haver penhora, inclusive de dinheiro em conta.
+## Como se defender
+- **Embargos à execução:** em regra, 30 dias a contar da garantia, para discutir o débito.
+- **Exceção de pré-executividade:** defesa sem garantia, para questões que o juiz pode ver de plano, como prescrição, desde que haja prova pronta (Súmula 393 do STJ).
+- **Parcelamento ou transação:** regularização com benefícios previstos em lei.
+## Cuidados
+O prazo é curto, e o bloqueio de contas pode ocorrer cedo. Guarde a citação, os documentos fiscais e as guias pagas.
+? A CDA pode estar errada?
+! Sim. Valores, tributos e períodos podem ser questionados, e a CDA deve cumprir requisitos legais.
+? Posso negociar depois de ser citado?
+! Em regra, sim. A transação e os parcelamentos continuam disponíveis, com condições próprias.
+~ Responder cedo amplia as saídas e reduz o risco de bloqueio.
+@ Recebeu uma execução fiscal? Tire suas dúvidas com um especialista da RDA Advogados.
+
+=== Dá para renegociar dívida com a Receita ou a PGFN
+% T 2026-12-16 C
+> **Dá. A transação tributária, regulada pela Lei 13.988/2020, permite renegociar dívidas com a União com desconto e prazo maior.** As condições variam por edital e por perfil do devedor.
+## Como funciona
+A PGFN publica editais de transação, e o contribuinte adere pelo portal Regularize. Há modalidades para dívidas de qualquer tamanho dentro do limite do edital, para pequenas empresas e pessoas físicas, e para quem demonstra capacidade de pagamento menor.
+## O que costuma ser oferecido
+- Desconto sobre juros, multas e encargos legais, que pode chegar a 100% desses itens, mas limitado a 65% do valor total da inscrição na regra geral, e a 70% para pessoas físicas, microempresas, empresas de pequeno porte e outros perfis.
+- Entrada reduzida e saldo em muitas parcelas, em prazos que passam de 100 meses conforme o perfil.
+- Contribuições previdenciárias têm limite de 60 meses por previsão constitucional.
+## O que a adesão exige
+Em geral, é preciso incluir toda a dívida elegível, desistir de ações judiciais sobre os débitos incluídos e manter o pagamento em dia. O atraso pode levar à rescisão e à perda dos benefícios.
+## Atenção às janelas
+Os editais têm prazo de adesão. O mais recente de 2026 tinha encerramento em 30 de setembro, e novas janelas dependem de novo edital. Vale acompanhar os anúncios da PGFN.
+? Dívida com estado ou município também pode ser renegociada?
+! Muitos entes têm programas próprios de parcelamento ou de transação, com regras diferentes.
+? Preciso estar sendo executado para negociar?
+! Não. Quem tem débito inscrito em dívida ativa pode buscar a transação antes ou depois do processo.
+~ Comparar a transação com o parcelamento comum mostra qual compensa mais.
+@ Quer renegociar uma dívida tributária? Tire suas dúvidas com um especialista da RDA Advogados.
+
+=== Parcelamento de impostos: qual escolher
+% T 2026-12-16 C
+> **Parcelar imposto é possível de várias formas, e cada uma tem regras, prazos e consequências diferentes.** Escolher mal pode custar caro, porque o atraso de uma parcela pode derrubar o acordo.
+## As principais opções
+- **Parcelamento ordinário:** na Receita Federal ou na PGFN, em até 60 parcelas, sem desconto.
+- **Parcelamento do Simples Nacional:** para os débitos do DAS, também em até 60 parcelas.
+- **Transação tributária:** descontos sobre juros, multas e encargos, prazos mais longos e regras por edital.
+- **Programas estaduais e municipais:** para ICMS, ISS e IPTU, com leis próprias.
+## Como comparar
+Olhe o **valor total** que será pago, e não só a parcela. A transação costuma pesar mais para quem tem dívida antiga com muitos encargos. O parcelamento ordinário é mais simples para dívida recente e capacidade de pagamento boa.
+## Pontos de atenção
+- Cada empresa costuma ter limite de parcelamentos simultâneos de um mesmo tipo.
+- Pedir o parcelamento é reconhecer a dívida, o que interrompe a prescrição.
+- Tributos correntes devem continuar sendo pagos em dia.
+- O parcelamento rescinde com atrasos acima do permitido.
+## Antes de assinar
+Confirme se todos os débitos entram, se algum está prescrito ou sendo discutido, e se não há opção melhor aberta no momento.
+? Parcelar impede a empresa de ter certidão?
+! O parcelamento em dia permite certidão positiva com efeitos de negativa, na forma da lei.
+? Posso discutir a dívida e parcelar?
+! Em geral, o parcelamento exige a desistência da discussão do débito incluído.
+~ A melhor modalidade é a que a empresa consegue cumprir até o fim.
+@ Precisa parcelar impostos? Tire suas dúvidas com um especialista da RDA Advogados.
+
+=== Conta bloqueada por dívida de imposto: o que fazer
+% T 2026-12-16 C
+> **Quando a execução fiscal avança, o juiz pode ordenar o bloqueio de dinheiro em conta bancária da empresa.** O bloqueio é feito pelo sistema eletrônico Sisbajud, geralmente sem aviso prévio.
+## Por que acontece
+Na penhora, o dinheiro tem preferência sobre outros bens (CPC, artigo 835). O sistema permite a ordem de bloqueio em todas as instituições ao mesmo tempo, e o aviso ao devedor vem depois (artigo 854).
+## O que fazer logo
+- Pegue a cópia da decisão e do processo e verifique o valor e a origem da dívida.
+- Veja se o valor bloqueado ultrapassa a dívida, o que permite pedir a liberação do excesso.
+- Confira se há valores que a lei protege, como salários e parte da poupança (CPC, artigo 833).
+## Caminhos de defesa
+- **Garantir o débito de outra forma:** seguro-garantia ou fiança bancária podem substituir o dinheiro bloqueado.
+- **Embargos ou exceção de pré-executividade:** para discutir a dívida, inclusive prescrição.
+- **Parcelamento ou transação:** a adesão pode levar ao levantamento do bloqueio, conforme o caso.
+## Para a empresa
+Bloqueio de capital de giro pode parar a folha e os fornecedores. Por isso, vale ter uma estratégia pronta antes do caso virar rotina: acompanhar a dívida, avaliar a garantia e a negociação.
+? O bloqueio pode ser desfeito?
+! Pode, se houver excesso, erro, bem impenhorável ou substituição por garantia aceita.
+? Posso ser bloqueado sem ser avisado?
+! Sim. A lei permite a ordem sem aviso prévio, para evitar a retirada do dinheiro.
+~ Agir rápido nos primeiros dias reduz o tempo de caixa travado.
+@ Teve a conta bloqueada por imposto? Tire suas dúvidas com um especialista da RDA Advogados.
+
+=== Simples Nacional, lucro presumido ou lucro real: como escolher
+% T 2026-12-16 C
+> **O melhor regime tributário é o que gera o menor imposto dentro das regras, para o perfil real da empresa.** Faturamento ajuda a decidir, mas margem, folha e despesas pesam mais do que muita gente imagina.
+## O que muda em cada regime
+- **Simples Nacional:** imposto unificado em uma guia, com alíquotas por faixa de receita. Vale para empresas com receita bruta anual até R$ 4,8 milhões, dentro de regras de atividade.
+- **Lucro presumido:** o imposto sobre o lucro é calculado sobre uma margem presumida da receita, e não sobre o lucro de fato.
+- **Lucro real:** o imposto incide sobre o lucro contábil apurado, e permite aproveitar créditos de PIS e Cofins.
+## Quando cada um costuma ser interessante
+- Simples: empresas menores e com margens razoáveis, ou folha de pagamento alta em alguns anexos.
+- Presumido: empresas com margem de lucro maior que a presumida e poucos créditos.
+- Real: empresas com margem baixa, prejuízo ou muitas despesas dedutíveis e créditos.
+## O que mais entra na conta
+A tributação dos lucros distribuídos mudou com a Lei 15.270/2025, que prevê retenção de 10% sobre dividendos acima de R$ 50 mil por mês pagos por uma mesma empresa a uma pessoa física, a partir de 2026. Esse efeito entra no cálculo do que sobra para o sócio.
+## Como decidir
+A opção do regime é feita, em regra, uma vez por ano, e a troca tem prazo. A comparação deve usar os números dos últimos meses e a projeção do próximo ano, e não só uma regra geral.
+? Dá para mudar de regime no meio do ano?
+! Em regra, não. A opção vale para o ano-calendário, e as janelas de mudança são limitadas.
+? O Simples é sempre mais barato?
+! Não. Em alguns casos, o lucro presumido ou o real saem mais baratos.
+~ Simular os três regimes costuma ser o primeiro passo de qualquer planejamento.
+@ Quer saber qual regime compensa mais para sua empresa? Tire suas dúvidas com um especialista da RDA Advogados.
+
+=== Exclusão do Simples Nacional por dívida: o que fazer
+% T 2026-12-16 C
+> **Quem recebe um Termo de Exclusão do Simples Nacional por dívida pode evitar a saída regularizando os débitos ou apresentando defesa.** Os prazos contam a partir da ciência do termo, e passam rápido.
+## Quando isso acontece
+A Receita Federal e as administrações tributárias podem excluir do Simples a empresa que tem débitos com a Fazenda, sem exigibilidade suspensa. O termo é enviado pelo Domicílio Tributário Eletrônico do Simples Nacional, o DTE-SN, e a ciência ocorre conforme as regras do sistema.
+## Prazos
+- **Regularizar os débitos:** 90 dias contados da ciência do termo, prazo ampliado pela Lei Complementar 216/2025.
+- **Apresentar defesa:** 30 dias contados da ciência.
+## Como regularizar
+O pagamento pode ser à vista ou parcelado. O parcelamento comum de dívidas da Receita e da PGFN chega a 60 parcelas, e a PGFN também oferece transação para dívida ativa. Quando todos os débitos listados são regularizados dentro do prazo, a exclusão deixa de ter efeito.
+## Quando contestar
+Se a dívida estiver paga, prescrita, em discussão com exigibilidade suspensa ou com valor errado, a defesa pode reverter a exclusão. É preciso juntar guias, extratos e comprovantes.
+## O que acontece se a empresa for excluída
+Ela passa a pagar tributos em outro regime, com carga e obrigações acessórias diferentes, e pode ter dificuldade de voltar ao Simples.
+? Preciso quitar tudo de uma vez?
+! Não. O parcelamento regulariza o débito, desde que todo o relatório de pendências seja incluído.
+? Vale a pena contestar?
+! Se houver erro ou dívida já resolvida, sim. A prova documental é decisiva.
+~ O termo deve ser consultado com frequência, porque o prazo passa a contar sem aviso por e-mail.
+@ Recebeu um termo de exclusão do Simples? Tire suas dúvidas com um especialista da RDA Advogados.
+
+=== Pagou imposto a mais: como recuperar o dinheiro
+% T 2026-12-16 C
+> **Quem pagou imposto indevido ou a maior tem direito à restituição ou à compensação, dentro do prazo de cinco anos.** É o que o Código Tributário Nacional prevê nos artigos 165 e 168.
+## Como o crédito nasce
+- Erro de cálculo, de alíquota ou de enquadramento.
+- Pagamento duplicado.
+- Tributo declarado inconstitucional ou ilegal por decisão judicial, como a exclusão do ICMS da base do PIS e da Cofins, que o STF decidiu em 2017.
+## Formas de recuperar
+- **Restituição:** a Receita devolve o valor em dinheiro.
+- **Compensação:** o crédito é usado para quitar outros tributos federais, por meio do PER/DCOMP.
+- **Ação judicial:** quando a Receita não reconhece o direito ou quando a tese depende de decisão do juiz.
+## Prazo
+Em regra, são cinco anos contados do pagamento indevido. Para teses decididas em ação judicial, o prazo depende da decisão e da data do trânsito em julgado.
+## Cuidados importantes
+A compensação feita sem direito pode ser não homologada e gerar multa, além de cobrança do valor. Evite "créditos prontos" oferecidos por terceiros sem origem comprovada. O contribuinte responde pelo que declara.
+## Como começar
+Uma revisão fiscal dos últimos cinco anos costuma encontrar créditos de PIS e Cofins, ICMS, contribuições previdenciárias e IRPJ. Documentos e escrituração em dia são a base.
+? Todo imposto pago a mais pode ser recuperado?
+! Pode, se o pagamento foi indevido e estiver dentro do prazo, com prova do erro.
+? Posso compensar por conta própria?
+! Há regras formais e risco de erro. A conferência prévia evita multas.
+~ A revisão fiscal é o jeito mais seguro de saber se há crédito a recuperar.
+@ Quer saber se sua empresa tem imposto a recuperar? Tire suas dúvidas com um especialista da RDA Advogados.
