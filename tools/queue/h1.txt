@@ -1,0 +1,161 @@
+=== Holding familiar vale a pena? Quando a resposta é não
+% H 2026-12-17 A
+> **Em boa parte dos casos, a resposta é não.** Holding familiar não é produto para todo mundo: ela só compensa quando há patrimônio, herdeiros e uma família disposta a seguir regras, e quando os custos fixos cabem no orçamento.
+## Quando costuma valer a pena
+- Há mais de um imóvel ou uma empresa para organizar na sucessão.
+- Há mais de um herdeiro, e os pais querem definir regras antes de partir.
+- Existe renda de aluguel relevante, e a simulação mostra economia de imposto.
+- A família conversa sem briga e aceita decisões em conjunto.
+## Quando costuma atrapalhar
+- O único bem é a moradia da família.
+- O patrimônio é pequeno e os custos anuais pesariam mais do que o ganho.
+- A família está em conflito: a holding não resolve briga, só muda o campo dela.
+- A ideia é esconder bens de credores. Isso é fraude e pode ser desfeito (Código Civil, artigo 158; CPC, artigo 792).
+## A pergunta certa
+Antes de abrir uma holding, pergunte qual problema ela resolve: sucessão sem inventário, regras de governança, organização de imóveis ou economia de imposto. Se existir um caminho mais simples, ele pode ser melhor.
+? Holding familiar serve só para quem é rico?
+! Não é questão de riqueza, mas de escala e objetivo. Para patrimônio pequeno, alternativas como testamento ou doação com usufruto costumam bastar.
+? Posso abrir holding para fugir de uma dívida?
+! Não. Transferir bens para escapar de credores pode ser anulado, e os sócios podem responder pessoalmente.
+~ O primeiro passo é levantar o patrimônio e simular custos e impostos antes de decidir.
+@ Quer saber se uma holding faz sentido para sua família? Tire suas dúvidas com um especialista da RDA Advogados.
+
+=== O que é holding familiar e como ela funciona
+% H 2026-12-19 A
+> **Holding familiar é uma empresa cujo patrimônio são os bens da família.** Os pais colocam imóveis, participações e outros bens na empresa, recebem quotas em troca e podem doar essas quotas aos filhos em vida, mantendo o usufruto.
+## O passo a passo básico
+- **Levantar o patrimônio:** o que existe, em nome de quem, com qual valor e quais dívidas.
+- **Escolher o modelo:** o tipo de sociedade e as regras que ela terá.
+- **Constituir a empresa:** contrato social, registro e inscrições.
+- **Integralizar:** transferir os bens para a empresa em troca de quotas.
+- **Doar quotas e definir regras:** a doação, o usufruto e a governança.
+## Palavras que aparecem no caminho
+- **Integralizar:** pagar o capital da empresa com bens.
+- **Doação de quotas:** entregar aos filhos a participação na empresa, e não os bens em si.
+- **Usufruto:** direito dos pais de continuar usando os bens e recebendo seus rendimentos.
+- **Legítima:** metade do patrimônio, que a lei reserva aos herdeiros necessários.
+## Para que ela serve
+Organizar a sucessão em vida, concentrar a gestão dos bens e criar regras de governança para a família. Esses objetivos dependem de planejamento: abrir a empresa é só uma etapa.
+? Holding é uma empresa de verdade?
+! Sim. Ela tem CNPJ, contabilidade e obrigações fiscais, e por isso gera custos recorrentes.
+? A holding elimina o inventário?
+! Para os bens que foram integrados e doados, o processo é mais simples. Bens que ficaram fora continuam sujeitos às regras normais.
+~ Cada família tem uma composição de bens, e o desenho da holding deve acompanhá-la.
+@ Quer entender como funcionaria a holding da sua família? Tire suas dúvidas com um especialista da RDA Advogados.
+
+=== Quanto custa abrir e manter uma holding familiar
+% H 2026-12-21 A
+> **O custo de uma holding não é só a abertura: o que mais pesa é a manutenção ao longo dos anos.** Quem decide olhando apenas o valor de constituição costuma ser surpreendido.
+## Custos de início
+- Honorários de estruturação e redação do contrato e dos documentos.
+- Custos de registro na Junta Comercial e de inscrições.
+- Registro dos imóveis e escrituras, quando houver transferência de bens.
+- Impostos eventuais na transferência, como o ITBI em casos específicos e o ITCMD na doação das quotas.
+## Custos que se repetem
+- Contabilidade mensal, que é obrigatória.
+- Declarações e obrigações fiscais da empresa.
+- Revisão periódica do contrato e da governança.
+## Como avaliar
+Some os custos anuais e compare com o benefício esperado: economia de imposto, tempo e conflito evitados na sucessão. Se o custo fixo consome boa parte da renda do patrimônio, a holding provavelmente não compensa.
+? Dá para abrir uma holding barata?
+! Estruturas simples existem, mas um desenho errado pode sair mais caro depois. O foco deve ser o encaixe, não o menor preço.
+? Quem paga os custos da holding?
+! A própria empresa, com os rendimentos dos bens. Por isso, o fluxo de caixa dela precisa cobrir as despesas.
+~ Uma simulação com números reais mostra se o investimento se paga.
+@ Quer simular o custo da holding da sua família? Tire suas dúvidas com um especialista da RDA Advogados.
+
+=== Holding familiar e impostos: ITCMD, ITBI e ganho de capital
+% H 2026-12-23 A
+> **Uma holding envolve três impostos principais: ITCMD, ITBI e imposto sobre ganho de capital.** Entender cada um evita surpresas e mostra quando a estrutura realmente economiza.
+## ITCMD
+É o imposto estadual sobre doações e heranças. Na holding, ele costuma incidir quando os pais doam as quotas aos filhos. A alíquota máxima é limitada por resolução do Senado (Resolução 9/1992), e cada estado define a sua dentro desse limite.
+## ITBI
+É o imposto municipal sobre a transferência de imóveis. Em regra, a Constituição (artigo 156, parágrafo 2º, inciso I) afasta a cobrança na integralização de bens em empresa, mas há exceção: se a atividade principal da empresa for comprar, vender ou alugar imóveis, o imposto pode incidir.
+## Ganho de capital
+Se o bem for integralizado por valor superior ao declarado no Imposto de Renda, a diferença pode gerar imposto sobre ganho. Integralizar pelo valor declarado evita esse efeito.
+## Holding sempre reduz imposto?
+Não. Em alguns casos, a tributação do aluguel melhora, mas isso depende de simulação. Em outros, a carga fica igual ou maior, somada ao custo de manter a empresa.
+? O ITCMD pode ser evitado com holding?
+! Não de forma automática. A doação das quotas costuma gerar o imposto, e a economia, quando existe, vem de outros ajustes.
+? Quem decide se o ITBI incide?
+! A lei municipal e a atividade da empresa. A análise deve ser feita antes da integralização.
+~ A simulação tributária, com os valores reais dos bens, é o passo central.
+@ Quer saber quanto imposto sua holding teria? Tire suas dúvidas com um especialista da RDA Advogados.
+
+=== Holding familiar protege o patrimônio? Cinco mitos
+% H 2026-12-25 A
+> **Holding familiar não blinda patrimônio de qualquer dívida, e vários mitos sobre ela circulam por aí.** Conhecer os limites evita decisões baseadas em promessas fáceis.
+## Mito 1: a holding blinda o patrimônio
+A holding pode organizar a sucessão e criar camadas de proteção, mas não impede a cobrança de dívidas. Transferência feita para fugir de credor pode ser anulada como fraude (Código Civil, artigo 158; CPC, artigo 792), e a personalidade da empresa pode ser desconsiderada (Código Civil, artigo 50).
+## Mito 2: com holding, não há inventário
+Os bens doados fora do inventário seguem a regra da doação. Bens que não foram integrados ou doados ainda precisam passar pelo inventário.
+## Mito 3: holding sempre reduz imposto
+Depende do caso. Pode haver economia, igualdade ou custo maior.
+## Mito 4: a holding resolve conflito entre filhos
+Não resolve. Regras claras de governança ajudam, mas a família precisa estar disposta a segui-las.
+## Mito 5: é possível contratar a herança de quem está vivo
+Não. O Código Civil proíbe contrato sobre herança de pessoa viva (artigo 426). A organização da sucessão deve usar instrumentos permitidos, como a doação de quotas, o testamento e o planejamento.
+? Então para que serve a holding?
+! Para organizar a sucessão, concentrar a gestão e definir regras de governança, dentro dos limites da lei.
+~ Uma proposta que promete blindagem total merece desconfiança.
+@ Quer entender o que a holding realmente resolve no seu caso? Tire suas dúvidas com um especialista da RDA Advogados.
+
+=== Alternativas à holding familiar para organizar a sucessão
+% H 2026-12-27 A
+> **Existem caminhos mais simples do que a holding para organizar a sucessão, e muitas famílias não precisam dela.** Vale conhecer as alternativas antes de abrir uma empresa.
+## As principais alternativas
+- **Testamento:** define como o patrimônio disponível será distribuído, respeitando a legítima dos herdeiros necessários.
+- **Doação com reserva de usufruto:** os pais doam os bens aos filhos, mas continuam usando e recebendo os rendimentos.
+- **Inventário extrajudicial:** em cartório, mais rápido, quando todos os herdeiros são maiores e capazes e estão de acordo (CPC, artigo 610, parágrafo 1º).
+- **Pacto antenupcial ou escritura de união estável:** definem o regime de bens e evitam dúvidas sobre o que é de quem.
+- **Seguro de vida:** entrega liquidez rápida aos herdeiros, para pagar impostos e despesas.
+## Como escolher
+A escolha depende do tamanho e da natureza do patrimônio, do número de herdeiros e do nível de conflito. Para quem tem poucos bens e uma família alinhada, uma combinação simples costuma ser suficiente e mais barata.
+## Quando a holding volta ao jogo
+Se há empresa, vários imóveis para gerir ou necessidade de regras de governança, a holding passa a fazer sentido, muitas vezes combinada com doação e testamento.
+? Posso usar mais de uma alternativa ao mesmo tempo?
+! Sim. É comum combinar doação com usufruto, testamento e seguro de vida.
+~ O melhor caminho é o mais simples que resolva o seu objetivo.
+@ Quer comparar caminhos para a sucessão da sua família? Tire suas dúvidas com um especialista da RDA Advogados.
+
+=== Doação de quotas com usufruto: cláusulas que protegem a família
+% H 2026-12-29 A
+> **Na doação de quotas, o contrato pode trazer cláusulas que protegem o patrimônio e evitam disputas.** São decisões que a família toma antes de assinar, e que dificilmente se corrigem depois.
+## Cláusulas mais comuns
+- **Usufruto:** os pais mantêm o direito de usar os bens e receber seus rendimentos, inclusive o direito de voto, se o contrato prever (Código Civil, artigo 1.390).
+- **Inalienabilidade:** o filho não pode vender as quotas. Pelo artigo 1.911 do Código Civil, ela também implica impenhorabilidade e incomunicabilidade.
+- **Impenhorabilidade:** as quotas não respondem por dívidas do donatário.
+- **Incomunicabilidade:** as quotas não entram na partilha em caso de divórcio.
+- **Reversão:** se o donatário morrer antes do doador, as quotas voltam ao doador (Código Civil, artigo 547).
+## Cuidados
+Cláusulas restritivas devem ter um motivo claro, e o contrato precisa dizer quem administra a empresa, quem decide e como a família resolve conflitos. Cláusulas mal redigidas podem gerar disputas e dificultar a gestão do dia a dia.
+## O papel da governança
+A doação funciona melhor quando acompanhada de regras: quem administra, quem decide, quem recebe os resultados, quem entra e sai e como se resolvem conflitos.
+? Dá para reverter a doação depois?
+! Em regra, a doação é definitiva, com exceções legais e as cláusulas de reversão previstas no contrato.
+? Toda doação precisa de cláusula restritiva?
+! Não. Elas são escolhas da família e devem ser usadas com um objetivo claro.
+~ Cada cláusula tem efeito próprio, e é melhor entendê-las antes de assinar.
+@ Quer saber quais cláusulas fazem sentido para sua família? Tire suas dúvidas com um especialista da RDA Advogados.
+
+=== Antes de abrir uma holding: teste das 5 perguntas e checklist
+% H 2026-12-31 A
+> **Cinco perguntas ajudam a descobrir se faz sentido abrir uma holding.** Se a maioria das respostas for sim, vale aprofundar com uma simulação. Se não, o caminho pode ser outro.
+## O teste das 5 perguntas
+- A família tem mais de um imóvel ou empresa?
+- Há mais de um herdeiro?
+- Existe renda de aluguel relevante?
+- A família conversa sem brigar sobre dinheiro e sucessão?
+- Há disposição para aceitar custos fixos anuais?
+## Documentos que costumam ser pedidos
+- Documentos pessoais e certidão de casamento ou escritura de união estável.
+- Escrituras, matrículas atualizadas e certidões dos imóveis.
+- Declaração de Imposto de Renda dos últimos anos.
+- Contratos e documentos de empresas das quais a família já é sócia.
+- Lista de dívidas e processos, quando houver.
+## Como preparar a conversa em família
+Reúna todos os envolvidos, explique o objetivo, ouça as preocupações de cada um e deixe claro o que será decidido e quando. Uma conversa bem conduzida antes da assinatura evita surpresas depois.
+? Todos os filhos precisam concordar?
+! Para a doação e a governança funcionarem bem, o ideal é que todos participem da conversa, mesmo que as decisões formais dependam de quem assina.
+~ Com os documentos reunidos e a família alinhada, a simulação fica mais precisa.
+@ Quer fazer o diagnóstico da sua família? Tire suas dúvidas com um especialista da RDA Advogados.

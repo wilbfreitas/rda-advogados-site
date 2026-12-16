@@ -27,7 +27,7 @@ with sync_playwright() as p:
         html=html.replace('<head>','<head>\n<base href="/">',1) if '<base ' not in html else html
         out=ROOT+('/index.html' if path=='/' else path+'index.html')
         if path!='/': os.makedirs(os.path.dirname(out),exist_ok=True)
-        open(out,'w').write(html)
+        import re as _re; html=_re.sub(r'<script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js[^>]*></script>','',html); open(out,'w').write(html)
     print(len(keys),'páginas',errs)
     json.dump(paths,open(''+ROOT+'/tools/paths.json','w'))
     b.close()

@@ -1,0 +1,129 @@
+=== Impasse entre sócios: como destravar uma decisão empatada
+% S 2026-12-18 A
+> **Impasse entre sócios é a situação em que ninguém consegue decidir, e a empresa fica parada.** O melhor momento para resolvê-lo é antes de ele acontecer, com regras escritas no acordo de sócios.
+## Por que o impasse acontece
+Sociedades com 50% para cada lado, ou com vetos cruzados, não têm quem desempate. Na falta de regra, a lei exige maioria do capital para decisões relevantes, e o empate pode paralisar a empresa.
+## A escada para sair do impasse
+Um bom acordo organiza etapas, da mais leve para a mais dura:
+- **Negociação direta** entre os sócios, com prazo definido.
+- **Mediação**, com um terceiro neutro que ajuda as partes a conversar.
+- **Especialista**, que opina tecnicamente sobre a questão disputada.
+- **Compra e venda forçada**, em que um sócio indica o preço e o outro escolhe se compra ou vende, como último recurso.
+## O que fazer sem acordo
+Sem regras, os caminhos são a negociação, a dissolução parcial ou total e a discussão judicial ou arbitral. Todos são mais lentos, caros e desgastantes.
+? Todo acordo precisa de cláusula de impasse?
+! Não precisa, mas é uma das mais úteis, principalmente em sociedades com dois sócios ou sócios com mesma participação.
+~ Definir a escada do impasse com calma evita decidir sob pressão.
+@ Sua sociedade corre risco de impasse? Tire suas dúvidas com um especialista da RDA Advogados.
+
+=== Quanto vale a empresa na saída de sócio: formas de calcular
+% S 2026-12-20 A
+> **O valor da empresa na saída de um sócio pode ser calculado de várias formas, e a escolha muda muito o resultado.** Se o contrato não disser como, a discussão costuma ir à Justiça.
+## Formas mais comuns
+- **Balanço de determinação:** apura o patrimônio da empresa na data da saída. É o método que a lei usa, quando o contrato é omisso.
+- **Múltiplo:** aplica um número de vezes sobre o faturamento ou o lucro.
+- **Fluxo de caixa descontado:** projeta resultados futuros e os traz a valor presente.
+- **Valor fixado anualmente:** os sócios combinam um valor por ano e o usam nas saídas.
+## O que diz a lei e a Justiça
+O Código Civil prevê que o sócio que sai recebe sua parte apurada em balanço, paga em até 90 dias (artigo 1.031). Em recursos recentes (REsp 1.877.331/SP e REsp 1.904.252/RS), o STJ afastou o fluxo de caixa descontado quando o contrato não o previa. O CPC, no artigo 606, trata da apuração dos haveres no processo.
+## Como se proteger
+Escolher o método no acordo, definir a data-base, o prazo e a forma de pagamento reduz o risco de disputa. Também é possível prever desconto ou prêmio para saídas em situações específicas.
+? Quem escolhe quem faz a avaliação?
+! O acordo pode indicar um avaliador independente ou um critério de escolha, para evitar impasses.
+~ O método de cálculo deve estar escrito antes de qualquer saída.
+@ Quer prever o valor da saída no seu acordo? Tire suas dúvidas com um especialista da RDA Advogados.
+
+=== Matriz de decisões entre sócios: quem decide o quê
+% S 2026-12-22 A
+> **Matriz de decisões é uma tabela, no acordo de sócios, que diz quem pode decidir o quê e com qual maioria.** Ela evita que cada decisão vire uma discussão sobre competência.
+## Como montar
+Liste as decisões da empresa em grupos, e para cada uma defina quem decide:
+- **Rotina:** administrador decide sozinho, dentro de um limite de valor.
+- **Importantes:** exigem aprovação conjunta, com maioria definida.
+- **Estratégicas:** exigem unanimidade ou maioria qualificada, como venda da empresa, endividamento alto ou entrada de novo sócio.
+## Alçadas e vetos
+As alçadas definem o valor que cada sócio pode gastar ou assinar sozinho. Os vetos dão a um sócio, mesmo minoritário, o poder de barrar decisões críticas. Use vetos com moderação: muitos vetos paralisam a empresa.
+## O que a lei prevê
+Sem regra no contrato, decisões relevantes dependem de maioria do capital social. A matriz permite ajustar isso à realidade do negócio.
+? A matriz precisa constar no contrato social?
+! Pode estar no acordo de sócios, desde que não contrarie o contrato e a lei.
+~ Uma boa matriz é simples o bastante para ser usada todos os dias.
+@ Quer organizar a divisão de poder entre os sócios? Tire suas dúvidas com um especialista da RDA Advogados.
+
+=== Os 12 pontos de um bom acordo de sócios
+% S 2026-12-24 A
+> **Um acordo de sócios completo costuma cobrir 12 pontos, agrupados em quatro blocos: pessoas, poder, dinheiro e continuidade.** Nem todo acordo precisa de todos, mas pensar em cada um evita surpresas.
+## Pessoas
+- Visão e propósito da sociedade.
+- Papéis e dedicação de cada sócio.
+- Remuneração e participação de familiares.
+## Poder
+- Administração e alçadas.
+- Quóruns e vetos.
+- Solução de impasses.
+## Dinheiro
+- Distribuição de lucros.
+- Aportes e diluição.
+- Valor da empresa.
+## Continuidade
+- Transferência de quotas ou ações.
+- Saída, exclusão e sucessão.
+- Proteção do negócio e solução de disputas.
+## Como usar
+Cada sócio responde sozinho às perguntas de cada ponto e depois os sócios comparam. As diferenças mostram onde o acordo precisa trabalhar.
+? Preciso de todos os 12 pontos?
+! Depende do tamanho e do momento da empresa. Os pontos de poder e de saída costumam ser os mais urgentes.
+~ Listar os pontos é o primeiro passo para escrever um acordo que funcione.
+@ Quer revisar os pontos do acordo da sua sociedade? Tire suas dúvidas com um especialista da RDA Advogados.
+
+=== Reunião de sócios para fazer o acordo: como preparar
+% S 2026-12-26 A
+> **Uma boa reunião para construir o acordo de sócios começa antes de os sócios se sentarem.** Preparação, um facilitador neutro e tempo suficiente fazem a diferença entre um acordo que sai do papel e outro que fica engavetado.
+## Antes da reunião
+- Cada sócio responde individualmente às perguntas dos temas do acordo, com cerca de 48 horas de antecedência.
+- As respostas são reunidas sem identificar quem escreveu, quando isso ajudar a conversa.
+- Define-se um facilitador neutro, que pode ser um advogado ou outro profissional.
+## Durante a reunião
+Reserve cerca de três horas. Siga etapas: comparar respostas, marcar onde há concordância e discordância (um semáforo ajuda), testar cenários difíceis, negociar os pontos vermelhos e registrar os princípios acordados.
+## Depois da reunião
+Os princípios viram minuta de acordo, que é revisada por todos e assinada. Combine também uma data para revisão periódica.
+? Preciso de advogado na reunião?
+! É recomendável, porque ele traduz o que os sócios querem em cláusulas válidas e equilibradas.
+~ Um bom processo reduz o risco de conflito antes mesmo de o acordo ser assinado.
+@ Quer organizar a reunião de sócios da sua empresa? Tire suas dúvidas com um especialista da RDA Advogados.
+
+=== Sinais de que a sociedade precisa de um acordo de sócios
+% S 2026-12-28 A
+> **Alguns sinais mostram que sua sociedade já deveria ter um acordo de sócios.** Se vários deles aparecem, o risco de conflito é concreto.
+## Sinais de alerta
+- Os sócios discordam com frequência sobre quem decide o quê.
+- Um sócio trabalha muito mais do que o outro, sem regra para compensar.
+- Há dúvidas sobre retiradas e distribuição de lucros.
+- Familiares começam a participar da empresa sem regra definida.
+- Um sócio quer sair, vender ou trazer um novo sócio, e não há regra para isso.
+- A empresa depende de uma pessoa, e ninguém sabe o que acontece se ela faltar.
+- Há participações iguais, como 50% para cada, sem forma de desempate.
+## Por que agir cedo
+Escrever regras quando todos estão em boa relação é muito mais simples do que fazê-lo em meio a um conflito. O acordo funciona como seguro: se tudo correr bem, ele quase não é usado, e se algo der errado, ele orienta.
+? Acordo de sócios serve para empresas pequenas?
+! Sim. Em sociedades pequenas, a falta de regra costuma pesar mais, porque cada sócio é essencial.
+~ Um diagnóstico rápido indica por onde começar.
+@ Sua sociedade apresenta esses sinais? Tire suas dúvidas com um especialista da RDA Advogados.
+
+=== Carta de princípios entre sócios: o primeiro passo do acordo
+% S 2026-12-30 A
+> **Carta de princípios é um documento curto em que os sócios registram o que combinaram sobre a sociedade, antes da minuta jurídica.** Ela transforma conversas em compromissos claros e facilita a redação do acordo.
+## O que costuma constar
+- Para onde a empresa vai e qual é o papel de cada sócio.
+- Como as decisões são tomadas e quais exigem consenso.
+- Como e quando os lucros são distribuídos.
+- O que acontece se alguém quiser sair, vender ou for afastado.
+- Como os conflitos serão tratados.
+## Diferença para o acordo
+A carta de princípios registra o espírito do combinado, em linguagem simples. O acordo de sócios traduz esses princípios em cláusulas jurídicas, com efeitos e consequências por descumprimento.
+## Por que ela ajuda
+Ao escrever, os sócios percebem pontos em que pensam diferente enquanto ainda é fácil conversar. A carta também serve de guia quando surgem dúvidas sobre o que foi acordado.
+? A carta de princípios tem valor jurídico?
+! Pode ter como indicativo de vontade, mas não substitui o acordo, que deve ser formalizado.
+~ Escrever os princípios é um bom começo para quem ainda não sabe por onde iniciar o acordo.
+@ Quer transformar o que vocês combinaram em um acordo? Tire suas dúvidas com um especialista da RDA Advogados.
