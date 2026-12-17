@@ -190,6 +190,7 @@ a.acard{text-decoration:none;color:inherit;transition:border-color .15s}a.acard:
 .tt .tp>span:not(.n){font-size:16px;line-height:1.5;color:var(--mist)}
 .tt .go{display:inline-flex;gap:10px;align-items:center;margin-top:6px;font:600 12px var(--display);letter-spacing:.14em;text-transform:uppercase;color:#fff}
 .tcb{display:flex;align-items:center;justify-content:space-between;margin-top:14px}
+.tall{display:flex;justify-content:center;margin-top:28px}.tall .btn{padding:16px 32px}
 .tdots{display:flex;gap:8px}.tdots i{width:28px;height:3px;background:var(--line);display:block}.tdots i.on{background:var(--navy)}
 @media(max-width:700px){.tt .slot .ph-in{display:none}.tt{flex-basis:92%;min-height:340px}.tt .tp{padding:20px 22px}}
 @media(max-width:980px){.hero2 .hbg{max-width:100%;width:100%;margin-left:0;aspect-ratio:1.7;max-height:none;min-height:0;object-position:34% 50%}.hero2 .hw{position:static;display:block;background:#0B1A50;padding:28px 24px 40px}.hero2 .hr{width:auto;text-align:left;align-items:flex-start}.hero2 .acts{justify-content:flex-start}.tg{grid-template-columns:1fr}.tt{min-height:96px}}
@@ -416,7 +417,7 @@ h1,h2,h3,h4{letter-spacing:-.02em}
 </div></section>
 
 <section class="temas" id="temas" aria-labelledby="h-temas"><div class="wrap">
-  <div class="th"><h2 id="h-temas" class="eyebrow">Categorias em destaque</h2><a class="sublink2" data-go="blog" data-cta="temas_blog" href="/blog/">Ver todos no blog <svg width="16" height="16"><use href="#arrow"></use></svg></a></div>
+  <div class="th"><h2 id="h-temas" class="eyebrow">Principais categorias em destaque no nosso blog</h2></div>
   <div class="tcar" role="region" aria-roledescription="carrossel" aria-label="Categorias em destaque do blog"><div class="ttrack" id="tcar" tabindex="0">
     <a class="tt" data-blog="M" data-cta="tema_meta" role="group" aria-roledescription="slide"><div class="slot has" data-slot="tema-meta" data-alt="" data-label="Foto: conta da Meta bloqueada" data-size="2400 × 1000"><img src="img/g-tema-meta.jpg" alt="Foto: conta da Meta bloqueada"></div><div class="tp"><span class="n">Categoria do blog · 01</span><b>Conta da Meta bloqueada</b><span>O que fazer nas primeiras horas para recuperar o acesso e proteger a operação da sua empresa.</span><span class="go">Ver conteúdos do tema <svg width="16" height="16"><use href="#arrow"></use></svg></span></div></a>
     <a class="tt" data-blog="B" data-cta="tema_marca" role="group" aria-roledescription="slide"><div class="slot has" data-slot="tema-marca" data-alt="" data-label="Foto: registro de marca" data-size="2400 × 1000"><img src="img/g-tema-marca.jpg" alt="Foto: registro de marca"></div><div class="tp"><span class="n">Categoria do blog · 02</span><b>Registro de marca</b><span>Proteja o nome da sua empresa antes de investir nele.</span><span class="go">Ver conteúdos do tema <svg width="16" height="16"><use href="#arrow"></use></svg></span></div></a>
@@ -424,6 +425,7 @@ h1,h2,h3,h4{letter-spacing:-.02em}
     <a class="tt" data-blog="T" data-cta="tema_tributario" role="group" aria-roledescription="slide"><div class="slot has" data-slot="tema-tributario" data-alt="" data-label="Foto: direito tributário" data-size="2400 × 1000"><img src="img/g-area-tributario.jpg" alt="Foto: direito tributário"></div><div class="tp"><span class="n">Categoria do blog · 04</span><b>Direito tributário</b><span>Dívida antiga, prescrição, renegociação e como pagar menos imposto dentro da lei.</span><span class="go">Ver conteúdos do tema <svg width="16" height="16"><use href="#arrow"></use></svg></span></div></a>
     <a class="tt" data-blog="H" data-cta="tema_holding" role="group" aria-roledescription="slide"><div class="slot has" data-slot="tema-holding" data-alt="" data-label="Foto: holding familiar" data-size="2400 × 1000"><img src="img/g-area-familiares.jpg" alt="Foto: holding familiar"></div><div class="tp"><span class="n">Categoria do blog · 05</span><b>Holding familiar</b><span>Quando vale a pena, quanto custa e quais as alternativas para proteger a sucessão.</span><span class="go">Ver conteúdos do tema <svg width="16" height="16"><use href="#arrow"></use></svg></span></div></a>
   </div><div class="tcb"><div class="tdots" id="tdots"><i class="on"></i><i></i><i></i><i></i><i></i></div><div class="cbtns" style="margin:0"><button type="button" class="cb tb" data-d="-1" aria-label="Conteúdo anterior"><svg width="18" height="18" style="transform:rotate(180deg)"><use href="#arrow"></use></svg></button><button type="button" class="cb tb" data-d="1" aria-label="Próximo conteúdo"><svg width="18" height="18"><use href="#arrow"></use></svg></button></div></div></div>
+  <div class="tall"><a class="btn btn-line" data-go="blog" data-cta="temas_blog" href="/blog/">Ver todos os conteúdos do blog <svg width="16" height="16"><use href="#arrow"></use></svg></a></div>
 </div></section>
 
 
@@ -1254,7 +1256,15 @@ renderHome();route();
 <script>(function(){var t=document.getElementById('dcar');if(!t)return;[].forEach.call(document.querySelectorAll('.cb'),function(b){b.addEventListener('click',function(){var w=t.querySelector('.cs').getBoundingClientRect().width+16;t.scrollBy({left:(+b.dataset.d)*w,behavior:'smooth'})})})})();</script>
 <script>(function(){var t=document.getElementById('tcar');if(!t)return;var d=document.querySelectorAll('#tdots i');function w(){return t.querySelector('.tt').getBoundingClientRect().width+16}
 [].forEach.call(document.querySelectorAll('.tb'),function(b){b.addEventListener('click',function(){t.scrollBy({left:(+b.dataset.d)*w(),behavior:'smooth'})})});
-t.addEventListener('scroll',function(){var i=Math.round(t.scrollLeft/w());[].forEach.call(d,function(x,k){x.className=k===i?'on':''})},{passive:true})})();</script>
+t.addEventListener('scroll',function(){var i=Math.round(t.scrollLeft/w());[].forEach.call(d,function(x,k){x.className=k===i?'on':''})},{passive:true});
+var rm=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches,paused=false,vis=true,tm=null,n=t.querySelectorAll('.tt').length;
+function next(){if(paused||!vis||document.hidden)return;var i=Math.round(t.scrollLeft/w());t.scrollTo({left:(i+1>=n?0:(i+1)*w()),behavior:'smooth'})}
+function go(){stop();if(!rm)tm=setInterval(next,4500)}function stop(){if(tm){clearInterval(tm);tm=null}}
+var box=t.parentNode;['mouseenter','focusin','touchstart'].forEach(function(e){box.addEventListener(e,function(){paused=true},{passive:true})});
+['mouseleave','focusout'].forEach(function(e){box.addEventListener(e,function(){paused=false})});
+box.addEventListener('touchend',function(){setTimeout(function(){paused=false},6000)},{passive:true});
+if('IntersectionObserver' in window){new IntersectionObserver(function(en){vis=en[0].isIntersecting}).observe(box)}
+go()})();</script>
 <script>(function(){
 var ico={ig:'<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.2" cy="6.8" r="1.2" fill="currentColor"/></svg>',
 in:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h3.6v11H4zM5.8 3.5a2.1 2.1 0 1 1 0 4.2 2.1 2.1 0 0 1 0-4.2zM10 9h3.4v1.6c.6-1 1.8-1.9 3.6-1.9 3.4 0 4 2.2 4 5.1V20h-3.6v-5.4c0-1.3 0-2.9-1.8-2.9s-2 1.4-2 2.8V20H10z" fill="currentColor"/></svg>',
